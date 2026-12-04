@@ -1,0 +1,22 @@
+{
+  "group_id": "a821d74e-b3e6-4623-9667-27a973d46978",
+  "objects": [
+    {
+      "id": "9aadb0bf-f23a-459e-896c-b728cbc0b18a",
+      "name": "base",
+      "prompt": "an elf statue made of white marble, Its a tolkien elf with noble robes",
+      "size": {
+        "width": 48,
+        "height": 48
+      },
+      "directions": 1,
+      "view": "low top-down",
+      "rotations": {
+        "unknown": "rotations/an_elf_statue_made_of_white_ma.png"
+      },
+      "animations": {}
+    }
+  ],
+  "export_version": "1.1",
+  "export_date": "2026-12-04T20:36:38.123638"
+}
