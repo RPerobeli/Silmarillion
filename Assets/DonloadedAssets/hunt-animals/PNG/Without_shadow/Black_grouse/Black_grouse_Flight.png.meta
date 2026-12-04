@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: c7b1d0c721bf8b34d82c8d0ae474e801
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -893915102669997256
+    second: Black_grouse_Flight_0
+  - first:
+      213: -236292640320438712
+    second: Black_grouse_Flight_1
+  - first:
+      213: 5921559472147134457
+    second: Black_grouse_Flight_2
+  - first:
+      213: -6906235377149311519
+    second: Black_grouse_Flight_3
+  - first:
+      213: -4694318920470341195
+    second: Black_grouse_Flight_4
+  - first:
+      213: -5979745948428700468
+    second: Black_grouse_Flight_5
+  - first:
+      213: 3883847362569007642
+    second: Black_grouse_Flight_6
+  - first:
+      213: 9016649127499300668
+    second: Black_grouse_Flight_7
+  - first:
+      213: -2684911705167725482
+    second: Black_grouse_Flight_8
+  - first:
+      213: 8414284609818554721
+    second: Black_grouse_Flight_9
+  - first:
+      213: -3863058329740171237
+    second: Black_grouse_Flight_10
+  - first:
+      213: 4556903256789980229
+    second: Black_grouse_Flight_11
+  - first:
+      213: -8815671382466318122
+    second: Black_grouse_Flight_12
+  - first:
+      213: 626424083892464749
+    second: Black_grouse_Flight_13
+  - first:
+      213: -3737243427276720258
+    second: Black_grouse_Flight_14
+  - first:
+      213: 2843741725873157624
+    second: Black_grouse_Flight_15
+  - first:
+      213: -4410718155169719466
+    second: Black_grouse_Flight_16
+  - first:
+      213: 7283470993385818816
+    second: Black_grouse_Flight_17
+  - first:
+      213: 1727332848852329203
+    second: Black_grouse_Flight_18
+  - first:
+      213: -2605895401353865030
+    second: Black_grouse_Flight_19
+  - first:
+      213: 6928732197869809940
+    second: Black_grouse_Flight_20
+  - first:
+      213: 8192201354424092252
+    second: Black_grouse_Flight_21
+  - first:
+      213: 2447959600261083161
+    second: Black_grouse_Flight_22
+  - first:
+      213: 1878733616566562549
+    second: Black_grouse_Flight_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Black_grouse_Flight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 101
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b7ff543fc2893f0800000000000000
+      internalID: -893915102669997256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 100
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e39a6781588bcf0800000000000000
+      internalID: -236292640320438712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_2
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 100
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7fda557fa9d2250800000000000000
+      internalID: 5921559472147134457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_3
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 101
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e587c9e38f1820a0800000000000000
+      internalID: -6906235377149311519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_4
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 101
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b958fa30dd6adeb0800000000000000
+      internalID: -4694318920470341195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_5
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 101
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc473d0fdbca30da0800000000000000
+      internalID: -5979745948428700468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 68
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1273c7499236e530800000000000000
+      internalID: 3883847362569007642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_7
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 67
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f7ee4fb92912d70800000000000000
+      internalID: 9016649127499300668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_8
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 67
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c703887074dbad0800000000000000
+      internalID: -2684911705167725482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_9
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 68
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1617547954b85c470800000000000000
+      internalID: 8414284609818554721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_10
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 68
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18293d9ae8a36ac0800000000000000
+      internalID: -3863058329740171237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_11
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 68
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54499c85e5f5d3f30800000000000000
+      internalID: 4556903256789980229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 39
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0b487c59178a580800000000000000
+      internalID: -8815671382466318122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 38
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ce827a26181b800800000000000000
+      internalID: 626424083892464749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 37
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77f10657e4a22cc0800000000000000
+      internalID: -3737243427276720258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 37
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f530ab6800077720800000000000000
+      internalID: 2843741725873157624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 39
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b1eb4f43bf9c2c0800000000000000
+      internalID: -4410718155169719466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 40
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca8f9c6746141560800000000000000
+      internalID: 7283470993385818816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2e4b00318b8f710800000000000000
+      internalID: 1727332848852329203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_19
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 6
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab89a7860fff5dbd0800000000000000
+      internalID: -2605895401353865030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_20
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 5
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41177d5593dc72060800000000000000
+      internalID: 6928732197869809940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_21
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 5
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c560cea4abb80b170800000000000000
+      internalID: 8192201354424092252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_22
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 7
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910b11e5946e8f120800000000000000
+      internalID: 2447959600261083161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black_grouse_Flight_23
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 8
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fee803354a921a10800000000000000
+      internalID: 1878733616566562549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Black_grouse_Flight_0: -893915102669997256
+      Black_grouse_Flight_1: -236292640320438712
+      Black_grouse_Flight_10: -3863058329740171237
+      Black_grouse_Flight_11: 4556903256789980229
+      Black_grouse_Flight_12: -8815671382466318122
+      Black_grouse_Flight_13: 626424083892464749
+      Black_grouse_Flight_14: -3737243427276720258
+      Black_grouse_Flight_15: 2843741725873157624
+      Black_grouse_Flight_16: -4410718155169719466
+      Black_grouse_Flight_17: 7283470993385818816
+      Black_grouse_Flight_18: 1727332848852329203
+      Black_grouse_Flight_19: -2605895401353865030
+      Black_grouse_Flight_2: 5921559472147134457
+      Black_grouse_Flight_20: 6928732197869809940
+      Black_grouse_Flight_21: 8192201354424092252
+      Black_grouse_Flight_22: 2447959600261083161
+      Black_grouse_Flight_23: 1878733616566562549
+      Black_grouse_Flight_3: -6906235377149311519
+      Black_grouse_Flight_4: -4694318920470341195
+      Black_grouse_Flight_5: -5979745948428700468
+      Black_grouse_Flight_6: 3883847362569007642
+      Black_grouse_Flight_7: 9016649127499300668
+      Black_grouse_Flight_8: -2684911705167725482
+      Black_grouse_Flight_9: 8414284609818554721
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

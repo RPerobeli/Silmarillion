@@ -86,8 +86,35 @@ Se Feanor pegar a mistura de obsidiana e onix e usar a maquina de lapidação es
 Feanor decide ir a Valmar para estudar a luz perenes das árvores.
 
 Capitulo 5 - Jornadas a Valmar para estudar as árvores.
-Objetivo: Identificar a necessidade de comunicação com Mahtan em Tirion, criação das Palantiri, aprendizado da lapidação esférica.
-Capitulo 6 - Jornada à base do Taniquetil
-objetivo: identificar o material Oricalco, que é uma rocha que, se tratada é capaz de armazenar a luz das árvores.
-Capitulo 7 - Testes e fracassos para criar as Silmarils em Tirion
+objetivo: identificar o material Oricalco que fica em uma mina na base do Taniquetil, que é uma rocha que, se tratada é capaz de armazenar a luz das árvores.
+
+Para ir a Valmar, Feanor conversa com Finarfin, pois Valmar é uma cidade predominante dos Vanyar, Finarfin acha uma boa ideia e propõe de Feanor ir com ele e sua família para visitar Ingwe, seu tio avô.
+Vale lembrar que Feanor não nunca gostou muito de sua madrasta Indis nem Fingolfin, nem Finarfin, mas finge gostar quando convém.
+Nessa viagem, irão Feanor, Indis, Finarfin, Finrod e Galadriel.
+Não é mostrada a viagem, ao chegar em Valmar, esses 4 companheiros de viagem estão espalhados pela cidade.
+(Valmar é um vilarejo mais simples, sem as construções faraônicas dos Noldor, mas ainda assim muito bela.) --> colocar na descrição de Valmar no arquivo de localidades.
+Há elfos na praça para escutar poesia.
+No caminho para as árvores, Feanor vê elfos cantando em campos de trigo e os trigos parecem brilhar com o canto, crescendo com mais qualidade.
+Feanor lembra que o cabelo de Galadriel brilha de forma que lembra a luz das árvores e pensa que eles são capazes de armazenar a luz.
+Feanor procura por Galadriel e tenta convencê-la a dar uma mecha de cabelo, pela segunda vez,
+falando sobre como sua ideia de como ser capaz de reproduzir a luz das árvores poderia ser benéfico para toda Valinor. Ela nega.
+Conversando com os Vanyar, Eles comentam de pedras que refletem as luzes das árvores de forma muito bela.
+Essas pedras ficam na mina do monte Taniquetil. Na mina há mto de uma pedra que refrata a luz, Quartzo, e Oricalco, que absorve a luz.
+Quando na mina, Feanor pode descobrir o Oricalco, mineral raro mas que quando tiver fora da mina, absorve a pálida luz das árvores.
+Os outros cristais são de quartzo, que Feanor aprende a moldar em uma lente para convergir a luz para um ponto específico.
+
+Feanor usa a Palantir para conversar com Mahtan, para falar do Quartzo e Oricalco, mas Mahtan comenta um reboliço entre os cidadãos de Tirion, que estão dizendo que Feanor não deveria ser o róximo alto rei dos Noldor.
+Inicio da intriga de faccções, causadas por Melkor. Muitos acreditam nas capacidades de Feanor, dado tudo o que ele criou, mas muitos julgam Feanor muito distante do povo,
+e que Fingolfin seria um melhor líder.
+
+Feanor volta para Tirion, junto com Finarfin, Indis, Galadriel e Finrod.
+
+
+Capitulo 6 - Testes e fracassos para criar as Silmarils em Tirion
 Objetivo: Solicita o cabelo de Galadriel pela terceira vez. Capitulo final onde Feanor finaliza com a criação das Silmarils.
+
+Ao chegar em Tirion, Feanor possui o oricalco com um leve brilho, mostrando que foi capaz de absorver a luz das árvores.
+Feanor pede mais uma vez o cabelo de Galadriel, pensando em unir o cabelo de Galadriel com o oricalco, mas ela nega pela terceira e última vez.
+Feanor deve assim então ter uma ideia de tentar focalizar a luz das árvores usando o quartzo.
+Feanor cria um conjunto de lupaz capaz de focalizar a luz no Oricalco (nem sempre dá certo)
+Feanor usa o aprendizado de Curunáro em durante a lapidação do oricalco, para inserir a alma na criação das Silmarils.
