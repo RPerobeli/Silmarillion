@@ -4,7 +4,7 @@
  <tile id="0">
   <objectgroup draworder="index" id="2">
    <object id="1" x="-0.0078125" y="47.9844">
-    <polygon points="0,0 12.0078,-0.0752841 13.5078,-34.9961 48.0023,-35.9899 48.0156,-47.9922 0.00390625,-47.9844"/>
+    <polygon points="0,0 11.2578,-0.0752841 11.2578,-36.9961 48.1273,-36.8649 48.0156,-47.9922 0.00390625,-47.9844"/>
    </object>
   </objectgroup>
  </tile>
@@ -16,8 +16,8 @@
  </tile>
  <tile id="2">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="-0.242147" y="0">
-    <polygon points="0,0 -0.00785317,11.9766 36.1796,12.5435 36.1835,47.9961 48.242,47.9844 48.2644,0"/>
+   <object id="2" x="0.125" y="-0.125">
+    <polygon points="0,0 47.5,0.125 47.75,47.625 37.75,48.125 37.75,7.125 0.5,7.5 0,7.25"/>
    </object>
   </objectgroup>
  </tile>
@@ -38,7 +38,7 @@
  </tile>
  <tile id="8">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="28.25" y="-0.5" width="19.25" height="48"/>
+   <object id="2" x="37.875" y="0" width="10.125" height="48"/>
   </objectgroup>
  </tile>
  <tile id="9">
@@ -59,7 +59,6 @@
  <tile id="12">
   <objectgroup draworder="index" id="2">
    <object id="1" x="0" y="0" width="12" height="48"/>
-   <object id="2" x="0" y="0" width="16.75" height="48"/>
   </objectgroup>
  </tile>
  <tile id="14">
@@ -84,12 +83,12 @@
  </tile>
  <tile id="37">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="0" y="0" width="21.25" height="48"/>
+   <object id="3" x="0" y="0" width="15" height="48"/>
   </objectgroup>
  </tile>
  <tile id="39">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="33" y="0" width="15" height="48"/>
+   <object id="2" x="38.625" y="0" width="9.375" height="48"/>
   </objectgroup>
  </tile>
  <tile id="40">
@@ -119,13 +118,12 @@
  </tile>
  <tile id="45">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="26" y="0" width="22" height="48"/>
+   <object id="2" x="37.375" y="0" width="10.625" height="48"/>
   </objectgroup>
  </tile>
  <tile id="49">
   <objectgroup draworder="index" id="2">
    <object id="1" x="0" y="0" width="12" height="48"/>
-   <object id="2" x="0" y="0" width="18.75" height="48"/>
   </objectgroup>
  </tile>
  <tile id="51">
@@ -180,6 +178,16 @@
    <object id="2" x="0" y="0" width="48" height="48"/>
   </objectgroup>
  </tile>
+ <tile id="77">
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="0" y="0" width="10.5" height="48"/>
+  </objectgroup>
+ </tile>
+ <tile id="79">
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="37.7196" y="-0.200104" width="48" height="48"/>
+  </objectgroup>
+ </tile>
  <tile id="80">
   <objectgroup draworder="index" id="2">
    <object id="1" x="3" y="0" width="45" height="48"/>
@@ -192,13 +200,12 @@
  </tile>
  <tile id="82">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="26.75" y="0" width="21.25" height="48"/>
+   <object id="2" x="37.625" y="0" width="10.375" height="48"/>
   </objectgroup>
  </tile>
  <tile id="86">
   <objectgroup draworder="index" id="2">
    <object id="1" x="0" y="0" width="12" height="48"/>
-   <object id="2" x="0" y="0" width="20.5" height="48"/>
   </objectgroup>
  </tile>
  <tile id="88">
@@ -239,16 +246,29 @@
    <object id="2" x="0" y="0" width="45" height="48"/>
   </objectgroup>
  </tile>
+ <tile id="114">
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="0" y="0" width="48" height="15"/>
+  </objectgroup>
+ </tile>
+ <tile id="115">
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="0" y="3" width="48" height="12"/>
+  </objectgroup>
+ </tile>
+ <tile id="116">
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="0" y="0" width="48" height="15"/>
+  </objectgroup>
+ </tile>
  <tile id="119">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="36" y="0" width="12" height="48"/>
-   <object id="2" x="25.5" y="0" width="22.5" height="48"/>
+   <object id="1" x="37.5" y="0" width="10.5" height="48"/>
   </objectgroup>
  </tile>
  <tile id="123">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="0" y="0" width="12" height="48"/>
-   <object id="2" x="0" y="0" width="22.75" height="48"/>
+   <object id="1" x="0" y="0" width="10.625" height="48"/>
   </objectgroup>
  </tile>
  <tile id="128">

@@ -1,0 +1,5579 @@
+fileFormatVersion: 2
+guid: 9fa70b5a86cfab0499677ece71b74db5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3577835877752853003
+    second: GrassTirion_0
+  - first:
+      213: -7618341337664897486
+    second: GrassTirion_1
+  - first:
+      213: 5713464884687975619
+    second: GrassTirion_2
+  - first:
+      213: -217123267645980433
+    second: GrassTirion_3
+  - first:
+      213: -7827126417829316288
+    second: GrassTirion_4
+  - first:
+      213: -5309455917467106099
+    second: GrassTirion_5
+  - first:
+      213: 2576352898599425744
+    second: GrassTirion_6
+  - first:
+      213: -8178662874903513615
+    second: GrassTirion_7
+  - first:
+      213: 6028085681272924756
+    second: GrassTirion_8
+  - first:
+      213: -4260870264056668909
+    second: GrassTirion_9
+  - first:
+      213: -3189665455903995454
+    second: GrassTirion_10
+  - first:
+      213: 6289022567066993663
+    second: GrassTirion_11
+  - first:
+      213: 2043829454755557056
+    second: GrassTirion_12
+  - first:
+      213: -1760543752642344207
+    second: GrassTirion_13
+  - first:
+      213: 8411649545847607379
+    second: GrassTirion_14
+  - first:
+      213: -8903588972345343380
+    second: GrassTirion_15
+  - first:
+      213: 1138920103512843150
+    second: GrassTirion_16
+  - first:
+      213: -2231882899186748661
+    second: GrassTirion_17
+  - first:
+      213: 6436474393280014834
+    second: GrassTirion_18
+  - first:
+      213: 9093315361406777443
+    second: GrassTirion_19
+  - first:
+      213: 4681679311123204198
+    second: GrassTirion_20
+  - first:
+      213: 3253102553704527544
+    second: GrassTirion_21
+  - first:
+      213: 4147014000630413878
+    second: GrassTirion_22
+  - first:
+      213: 8197174430370493152
+    second: GrassTirion_23
+  - first:
+      213: -5999875356250884033
+    second: GrassTirion_24
+  - first:
+      213: 6014363517111619377
+    second: GrassTirion_25
+  - first:
+      213: 4396482375874330473
+    second: GrassTirion_26
+  - first:
+      213: -2230345825562072027
+    second: GrassTirion_27
+  - first:
+      213: 2391584749502952424
+    second: GrassTirion_28
+  - first:
+      213: -6560417612853237328
+    second: GrassTirion_29
+  - first:
+      213: -8227226136060699076
+    second: GrassTirion_30
+  - first:
+      213: 2229112146646943407
+    second: GrassTirion_31
+  - first:
+      213: -5009369103424462670
+    second: GrassTirion_32
+  - first:
+      213: 8397991513483649267
+    second: GrassTirion_33
+  - first:
+      213: -3819705965410753626
+    second: GrassTirion_34
+  - first:
+      213: -8267316965558326523
+    second: GrassTirion_35
+  - first:
+      213: -1815107939414725462
+    second: GrassTirion_36
+  - first:
+      213: -8658273914394812589
+    second: GrassTirion_37
+  - first:
+      213: -7997114457394843945
+    second: GrassTirion_38
+  - first:
+      213: -8076068579556401930
+    second: GrassTirion_39
+  - first:
+      213: -4082472978263934841
+    second: GrassTirion_40
+  - first:
+      213: -2082983577968427168
+    second: GrassTirion_41
+  - first:
+      213: 1177391859234191465
+    second: GrassTirion_42
+  - first:
+      213: -4483287034252296279
+    second: GrassTirion_43
+  - first:
+      213: -7041167902730728447
+    second: GrassTirion_44
+  - first:
+      213: -4998630691405691338
+    second: GrassTirion_45
+  - first:
+      213: -8937421492694194041
+    second: GrassTirion_46
+  - first:
+      213: 7216386371853204235
+    second: GrassTirion_47
+  - first:
+      213: 140816569612024046
+    second: GrassTirion_48
+  - first:
+      213: 1464562180061951597
+    second: GrassTirion_49
+  - first:
+      213: -8975446134989039915
+    second: GrassTirion_50
+  - first:
+      213: -8497915626584378082
+    second: GrassTirion_51
+  - first:
+      213: -5182045198127651572
+    second: GrassTirion_52
+  - first:
+      213: 3454539352221460139
+    second: GrassTirion_53
+  - first:
+      213: -5019500788651238827
+    second: GrassTirion_54
+  - first:
+      213: 560169331744978341
+    second: GrassTirion_55
+  - first:
+      213: -1670490468048650350
+    second: GrassTirion_56
+  - first:
+      213: -2077012012375284629
+    second: GrassTirion_57
+  - first:
+      213: 4036070007361625659
+    second: GrassTirion_58
+  - first:
+      213: 153509031818857008
+    second: GrassTirion_59
+  - first:
+      213: -4614530723050748415
+    second: GrassTirion_60
+  - first:
+      213: 1382468482484799354
+    second: GrassTirion_61
+  - first:
+      213: -8925423000294957902
+    second: GrassTirion_62
+  - first:
+      213: -4345211782447345444
+    second: GrassTirion_63
+  - first:
+      213: 6862932329202280381
+    second: GrassTirion_64
+  - first:
+      213: -8396094442860615465
+    second: GrassTirion_65
+  - first:
+      213: 2200464248982565030
+    second: GrassTirion_66
+  - first:
+      213: -8915297802182592695
+    second: GrassTirion_67
+  - first:
+      213: 8098984076890807505
+    second: GrassTirion_68
+  - first:
+      213: -1621093702159099353
+    second: GrassTirion_69
+  - first:
+      213: -3671583003225791109
+    second: GrassTirion_70
+  - first:
+      213: 8710296293317699216
+    second: GrassTirion_71
+  - first:
+      213: -190608097390162091
+    second: GrassTirion_72
+  - first:
+      213: -857981712831945857
+    second: GrassTirion_73
+  - first:
+      213: 3028522919647447551
+    second: GrassTirion_74
+  - first:
+      213: 729938201932749555
+    second: GrassTirion_75
+  - first:
+      213: -6197464059666188703
+    second: GrassTirion_76
+  - first:
+      213: 7597129112277494068
+    second: GrassTirion_77
+  - first:
+      213: -7013471773007655743
+    second: GrassTirion_78
+  - first:
+      213: 4991718516939221618
+    second: GrassTirion_79
+  - first:
+      213: 7786011114330642629
+    second: GrassTirion_80
+  - first:
+      213: 3558965230103313987
+    second: GrassTirion_81
+  - first:
+      213: -8753104767914836550
+    second: GrassTirion_82
+  - first:
+      213: 995989016993148059
+    second: GrassTirion_83
+  - first:
+      213: 8237406128154582476
+    second: GrassTirion_84
+  - first:
+      213: -3528538645865810014
+    second: GrassTirion_85
+  - first:
+      213: 335989254752256722
+    second: GrassTirion_86
+  - first:
+      213: -1784119566710080757
+    second: GrassTirion_87
+  - first:
+      213: -2734262457139202333
+    second: GrassTirion_88
+  - first:
+      213: -5613386639176168229
+    second: GrassTirion_89
+  - first:
+      213: -1018021304150606679
+    second: GrassTirion_90
+  - first:
+      213: 5904447234838804636
+    second: GrassTirion_91
+  - first:
+      213: 7655465150200409881
+    second: GrassTirion_92
+  - first:
+      213: -1891828000349227896
+    second: GrassTirion_93
+  - first:
+      213: 8061609836038314703
+    second: GrassTirion_94
+  - first:
+      213: 6813979274699508263
+    second: GrassTirion_95
+  - first:
+      213: 993280154550327179
+    second: GrassTirion_96
+  - first:
+      213: 7082486898415016217
+    second: GrassTirion_97
+  - first:
+      213: 3773781472144439563
+    second: GrassTirion_98
+  - first:
+      213: 4769730372930410506
+    second: GrassTirion_99
+  - first:
+      213: -309153755818021837
+    second: GrassTirion_100
+  - first:
+      213: 6118432476091947242
+    second: GrassTirion_101
+  - first:
+      213: -378465009559980963
+    second: GrassTirion_102
+  - first:
+      213: 6576878472499695058
+    second: GrassTirion_103
+  - first:
+      213: -8896744435881026489
+    second: GrassTirion_104
+  - first:
+      213: -3852644592176631508
+    second: GrassTirion_105
+  - first:
+      213: 3687755682081448924
+    second: GrassTirion_106
+  - first:
+      213: 3530399750693601131
+    second: GrassTirion_107
+  - first:
+      213: -1170468894197465708
+    second: GrassTirion_108
+  - first:
+      213: -8736727217140853862
+    second: GrassTirion_109
+  - first:
+      213: 190289519713311089
+    second: GrassTirion_110
+  - first:
+      213: 7517484539257554923
+    second: GrassTirion_111
+  - first:
+      213: -2360127273176373806
+    second: GrassTirion_112
+  - first:
+      213: -1440969767558292415
+    second: GrassTirion_113
+  - first:
+      213: -5573134082079636816
+    second: GrassTirion_114
+  - first:
+      213: -971312152950114882
+    second: GrassTirion_115
+  - first:
+      213: 6056938889111280213
+    second: GrassTirion_116
+  - first:
+      213: -1601620213282403523
+    second: GrassTirion_117
+  - first:
+      213: -6727121862044826231
+    second: GrassTirion_118
+  - first:
+      213: -1930549395203091610
+    second: GrassTirion_119
+  - first:
+      213: -6748436947826495539
+    second: GrassTirion_120
+  - first:
+      213: -917267931405794773
+    second: GrassTirion_121
+  - first:
+      213: 7161810045966198046
+    second: GrassTirion_122
+  - first:
+      213: 1091653952749691976
+    second: GrassTirion_123
+  - first:
+      213: -6977219047580023741
+    second: GrassTirion_124
+  - first:
+      213: 5836434507332265280
+    second: GrassTirion_125
+  - first:
+      213: -1753293410645683578
+    second: GrassTirion_126
+  - first:
+      213: 403163661057913827
+    second: GrassTirion_127
+  - first:
+      213: 8726899820424079796
+    second: GrassTirion_128
+  - first:
+      213: -3542360917864100089
+    second: GrassTirion_129
+  - first:
+      213: 4481035285407963577
+    second: GrassTirion_130
+  - first:
+      213: 161594645282652187
+    second: GrassTirion_131
+  - first:
+      213: 4030867872648168162
+    second: GrassTirion_132
+  - first:
+      213: 3375298622959049373
+    second: GrassTirion_133
+  - first:
+      213: 8265532683526581781
+    second: GrassTirion_134
+  - first:
+      213: 4419858303194708001
+    second: GrassTirion_135
+  - first:
+      213: -35354346322986837
+    second: GrassTirion_136
+  - first:
+      213: 5940580319860515443
+    second: GrassTirion_137
+  - first:
+      213: -8321513511090285574
+    second: GrassTirion_138
+  - first:
+      213: 174486609709811607
+    second: GrassTirion_139
+  - first:
+      213: 342158253135209895
+    second: GrassTirion_140
+  - first:
+      213: 737651379239559506
+    second: GrassTirion_141
+  - first:
+      213: 8022201144876993309
+    second: GrassTirion_142
+  - first:
+      213: -408152468336639673
+    second: GrassTirion_143
+  - first:
+      213: -6182864324725200923
+    second: GrassTirion_144
+  - first:
+      213: -7326796372347931971
+    second: GrassTirion_145
+  - first:
+      213: -4510569671103577199
+    second: GrassTirion_146
+  - first:
+      213: -1110212543920137117
+    second: GrassTirion_147
+  - first:
+      213: -2657970583612812378
+    second: GrassTirion_148
+  - first:
+      213: 5696407132718220772
+    second: GrassTirion_149
+  - first:
+      213: -8967774853776964500
+    second: GrassTirion_150
+  - first:
+      213: 2511232023819629842
+    second: GrassTirion_151
+  - first:
+      213: 498698427244048078
+    second: GrassTirion_152
+  - first:
+      213: -1087478397525813191
+    second: GrassTirion_153
+  - first:
+      213: -6270796462077556486
+    second: GrassTirion_154
+  - first:
+      213: 7459763767195414945
+    second: GrassTirion_155
+  - first:
+      213: 8904154163129082834
+    second: GrassTirion_156
+  - first:
+      213: 9066907618403514687
+    second: GrassTirion_157
+  - first:
+      213: 984064735946592865
+    second: GrassTirion_158
+  - first:
+      213: -2752296399116444749
+    second: GrassTirion_159
+  - first:
+      213: 2158257734569827151
+    second: GrassTirion_160
+  - first:
+      213: -5161822586429580348
+    second: GrassTirion_161
+  - first:
+      213: -8134195566802788820
+    second: GrassTirion_162
+  - first:
+      213: 6547892618784123603
+    second: GrassTirion_163
+  - first:
+      213: 8548587203590006798
+    second: GrassTirion_164
+  - first:
+      213: 8432344893066767705
+    second: GrassTirion_165
+  - first:
+      213: -8455179266414269961
+    second: GrassTirion_166
+  - first:
+      213: -3064506151121394657
+    second: GrassTirion_167
+  - first:
+      213: -1638722807166994693
+    second: GrassTirion_168
+  - first:
+      213: 6653513672800571991
+    second: GrassTirion_169
+  - first:
+      213: -1802470896864994617
+    second: GrassTirion_170
+  - first:
+      213: -8230842168696785521
+    second: GrassTirion_171
+  - first:
+      213: -438312668461387781
+    second: GrassTirion_172
+  - first:
+      213: -2750768425104965256
+    second: GrassTirion_173
+  - first:
+      213: -4903366902233119328
+    second: GrassTirion_174
+  - first:
+      213: -3341670317143949432
+    second: GrassTirion_175
+  - first:
+      213: -8409227824179035421
+    second: GrassTirion_176
+  - first:
+      213: 1114193961650058845
+    second: GrassTirion_177
+  - first:
+      213: 6601957915241733548
+    second: GrassTirion_178
+  - first:
+      213: 1726488024396737016
+    second: GrassTirion_179
+  - first:
+      213: -5641742321540473970
+    second: GrassTirion_180
+  - first:
+      213: 2079142239553416421
+    second: GrassTirion_181
+  - first:
+      213: 4173890936611674014
+    second: GrassTirion_182
+  - first:
+      213: -2500329166295612870
+    second: GrassTirion_183
+  - first:
+      213: -3764733785878282942
+    second: GrassTirion_184
+  - first:
+      213: 5828467043105731424
+    second: GrassTirion_185
+  - first:
+      213: 5047446013000168110
+    second: GrassTirion_186
+  - first:
+      213: -28679709710608000
+    second: GrassTirion_187
+  - first:
+      213: -249492561002738667
+    second: GrassTirion_188
+  - first:
+      213: -8488724611650604203
+    second: GrassTirion_189
+  - first:
+      213: 8919285157777899649
+    second: GrassTirion_190
+  - first:
+      213: -7812137737015812844
+    second: GrassTirion_191
+  - first:
+      213: -6180151142234771431
+    second: GrassTirion_192
+  - first:
+      213: 3691651697696183535
+    second: GrassTirion_193
+  - first:
+      213: -2915194084509977080
+    second: GrassTirion_194
+  - first:
+      213: -3948658595308412991
+    second: GrassTirion_195
+  - first:
+      213: 5094349205024644247
+    second: GrassTirion_196
+  - first:
+      213: -4411647669655395041
+    second: GrassTirion_197
+  - first:
+      213: -190465044983891675
+    second: GrassTirion_198
+  - first:
+      213: 5621259739106325312
+    second: GrassTirion_199
+  - first:
+      213: -2787629893447668795
+    second: GrassTirion_200
+  - first:
+      213: -215836484462997058
+    second: GrassTirion_201
+  - first:
+      213: -1101208677918218353
+    second: GrassTirion_202
+  - first:
+      213: 3942542997037771590
+    second: GrassTirion_203
+  - first:
+      213: -9170072159034464616
+    second: GrassTirion_204
+  - first:
+      213: 6669599083085676163
+    second: GrassTirion_205
+  - first:
+      213: -620393879563984673
+    second: GrassTirion_206
+  - first:
+      213: 5342616574403532265
+    second: GrassTirion_207
+  - first:
+      213: -9103387609599547516
+    second: GrassTirion_208
+  - first:
+      213: -427855129506852133
+    second: GrassTirion_209
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GrassTirion_0
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 967
+        width: 52
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b025b1e46c607a130800000000000000
+      internalID: 3577835877752853003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_1
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 961
+        width: 59
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e3fc6cae6364690800000000000000
+      internalID: -7618341337664897486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_2
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 971
+        width: 54
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4be789a0e4a4f40800000000000000
+      internalID: 5713464884687975619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_3
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 965
+        width: 59
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe04d77d98f9cfcf0800000000000000
+      internalID: -217123267645980433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_4
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 971
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049353d2ef5706390800000000000000
+      internalID: -7827126417829316288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_5
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 971
+        width: 53
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc407c849f50156b0800000000000000
+      internalID: -5309455917467106099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 527
+        width: 529
+        height: 434
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d61119af4b01c320800000000000000
+      internalID: 2576352898599425744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_7
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 863
+        width: 146
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f573bb927d8f7e80800000000000000
+      internalID: -8178662874903513615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_8
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 671
+        width: 242
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a24eb2dff08a350800000000000000
+      internalID: 6028085681272924756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_9
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 656
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d90e4e1195ed4c0800000000000000
+      internalID: -4260870264056668909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_10
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 653
+        width: 39
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9028cda280cb3d0800000000000000
+      internalID: -3189665455903995454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_11
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 652
+        width: 58
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3817e34b8174750800000000000000
+      internalID: 6289022567066993663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_12
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 640
+        width: 113
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce6f287f042d5c10800000000000000
+      internalID: 2043829454755557056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_13
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 637
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa4834e8ca4197e0800000000000000
+      internalID: -1760543752642344207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_14
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 637
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3509253f1be2cb470800000000000000
+      internalID: 8411649545847607379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_15
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 637
+        width: 35
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62454db009107480800000000000000
+      internalID: -8903588972345343380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_16
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 637
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e832f65ccc14ecf00800000000000000
+      internalID: 1138920103512843150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_17
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 634
+        width: 48
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0374b50452c601e0800000000000000
+      internalID: -2231882899186748661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_18
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 637
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f96a59db53f25950800000000000000
+      internalID: 6436474393280014834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_19
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 634
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368f04b8422f13e70800000000000000
+      internalID: 9093315361406777443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_20
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 637
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6684bc3678aa8f040800000000000000
+      internalID: 4681679311123204198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_21
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 637
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b679737987552d20800000000000000
+      internalID: 3253102553704527544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_22
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 634
+        width: 61
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ab52203472d8930800000000000000
+      internalID: 4147014000630413878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_23
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 635
+        width: 97
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2f524c6b632c170800000000000000
+      internalID: 8197174430370493152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_24
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 580
+        width: 56
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38bb06f6292cbca0800000000000000
+      internalID: -5999875356250884033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_25
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 607
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13fc18bd0cf477350800000000000000
+      internalID: 6014363517111619377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_26
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 589
+        width: 44
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f31436d61730d30800000000000000
+      internalID: 4396482375874330473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_27
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 580
+        width: 56
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ce81dd9483c01e0800000000000000
+      internalID: -2230345825562072027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_28
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 607
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e37d5498ad903120800000000000000
+      internalID: 2391584749502952424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_29
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 589
+        width: 44
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9aaaf80f6b4f4a0800000000000000
+      internalID: -6560417612853237328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_30
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 611
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3eda414b6503dd80800000000000000
+      internalID: -8227226136060699076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_31
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 596
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa64661efa56fee10800000000000000
+      internalID: 2229112146646943407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_32
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 580
+        width: 56
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0619957552b7ab0800000000000000
+      internalID: -5009369103424462670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_33
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 607
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f020fb79c8ab8470800000000000000
+      internalID: 8397991513483649267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_34
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 589
+        width: 44
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3604189adadfac0800000000000000
+      internalID: -3819705965410753626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_35
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 580
+        width: 56
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50be55e9507944d80800000000000000
+      internalID: -8267316965558326523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_36
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 607
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaca13a22f07fc6e0800000000000000
+      internalID: -1815107939414725462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_37
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 589
+        width: 44
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f57749fb1a7d780800000000000000
+      internalID: -8658273914394812589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_38
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 611
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dee6d285ca840190800000000000000
+      internalID: -7997114457394843945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_39
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 596
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fcd8dd6a6a0cef80800000000000000
+      internalID: -8076068579556401930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_40
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 580
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7887275c4742857c0800000000000000
+      internalID: -4082472978263934841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_41
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 577
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f3832d871c713e0800000000000000
+      internalID: -2082983577968427168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_42
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 580
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968371b68afe65010800000000000000
+      internalID: 1177391859234191465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_43
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 577
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aff641223a28c1c0800000000000000
+      internalID: -4483287034252296279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_44
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 578
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c4ad1291fb84e90800000000000000
+      internalID: -7041167902730728447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_45
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 580
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636066bbedb41aab0800000000000000
+      internalID: -4998630691405691338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_46
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 580
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78865004186e7f380800000000000000
+      internalID: -8937421492694194041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_47
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 577
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bb740db21c52460800000000000000
+      internalID: 7216386371853204235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_48
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 580
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8b63a8ce744f100800000000000000
+      internalID: 140816569612024046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_49
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 577
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66701e0b8b235410800000000000000
+      internalID: 1464562180061951597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_50
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 578
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6535f4b4fc07380800000000000000
+      internalID: -8975446134989039915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_51
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 580
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e157232f2c6511a80800000000000000
+      internalID: -8497915626584378082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_52
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 556
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c052593195da518b0800000000000000
+      internalID: -5182045198127651572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_53
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 562
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6a4c7ec3df0ff20800000000000000
+      internalID: 3454539352221460139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_54
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 556
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a56ae80a6275ab0800000000000000
+      internalID: -5019500788651238827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_55
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 556
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a53ab01a0f16c700800000000000000
+      internalID: 560169331744978341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_56
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 562
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fb84b15c931d8e0800000000000000
+      internalID: -1670490468048650350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_57
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 556
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64e6284498fc23e0800000000000000
+      internalID: -2077012012375284629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_58
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 554
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ed565a940030830800000000000000
+      internalID: 4036070007361625659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_59
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 556
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a806fa6af512200800000000000000
+      internalID: 153509031818857008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_60
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 562
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1060f6791c4e5ffb0800000000000000
+      internalID: -4614530723050748415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_61
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 556
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a770eab92c38f2310800000000000000
+      internalID: 1382468482484799354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_62
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 556
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc5155f117822480800000000000000
+      internalID: -8925423000294957902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_63
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 562
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd05261e7e4b2b3c0800000000000000
+      internalID: -4345211782447345444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_64
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 556
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db765af87980e3f50800000000000000
+      internalID: 6862932329202280381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_65
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 554
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d869a0b6941b7b80800000000000000
+      internalID: -8396094442860615465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_66
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 536
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a07d8d639e998e10800000000000000
+      internalID: 2200464248982565030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_67
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 548
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947f51a52ef764480800000000000000
+      internalID: -8915297802182592695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_68
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 541
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc1f909b1f556070800000000000000
+      internalID: 8098984076890807505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_69
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 544
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a1f27edd7b089e0800000000000000
+      internalID: -1621093702159099353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_70
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 536
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b756d5126baeb0dc0800000000000000
+      internalID: -3671583003225791109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_71
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 548
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0966a93645031e870800000000000000
+      internalID: 8710296293317699216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_72
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 541
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f0fbff1f2da5df0800000000000000
+      internalID: -190608097390162091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_73
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 544
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73eede8d26d714f0800000000000000
+      internalID: -857981712831945857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_74
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 545
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff907b3bc89770a20800000000000000
+      internalID: 3028522919647447551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_75
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 536
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa50326de2412a00800000000000000
+      internalID: 729938201932749555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_76
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 548
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166b857f54f2ef9a0800000000000000
+      internalID: -6197464059666188703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_77
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 541
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43924122dac6e6960800000000000000
+      internalID: 7597129112277494068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_78
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 544
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc46a7d4942bae90800000000000000
+      internalID: -7013471773007655743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_79
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 536
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ae6ec3b85264540800000000000000
+      internalID: 4991718516939221618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_80
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 548
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8dbee3bd77d0c60800000000000000
+      internalID: 7786011114330642629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_81
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 541
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e3644450cf36130800000000000000
+      internalID: 3558965230103313987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_82
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 544
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd78aae699b68680800000000000000
+      internalID: -8753104767914836550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_83
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 545
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c2116ebb672dd00800000000000000
+      internalID: 995989016993148059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_84
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 529
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd974bda35215270800000000000000
+      internalID: 8237406128154582476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_85
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 529
+        width: 36
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a73eecebcc180fc0800000000000000
+      internalID: -3528538645865810014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_86
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 529
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d24bd1727ca9a400800000000000000
+      internalID: 335989254752256722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_87
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 529
+        width: 36
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bfb6de4b88d37e0800000000000000
+      internalID: -1784119566710080757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_88
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 532
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6f78f28c2fd0ad0800000000000000
+      internalID: -2734262457139202333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_89
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 527
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc0bf8b79e3912b0800000000000000
+      internalID: -5613386639176168229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_90
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 529
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acb25084034fd1f0800000000000000
+      internalID: -1018021304150606679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_91
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 529
+        width: 36
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98ba9b1a7fc0f150800000000000000
+      internalID: 5904447234838804636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_92
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 529
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fe3146efcad3a60800000000000000
+      internalID: 7655465150200409881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_93
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 529
+        width: 36
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884fb0ff470eeb5e0800000000000000
+      internalID: -1891828000349227896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_94
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 532
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcadbd20f6790ef60800000000000000
+      internalID: 8061609836038314703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_95
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 527
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a865f5c0e109e50800000000000000
+      internalID: 6813979274699508263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_96
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 508
+        width: 46
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87da66b907d8cd00800000000000000
+      internalID: 993280154550327179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_97
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 503
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919926a3f4c0a4260800000000000000
+      internalID: 7082486898415016217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_98
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 511
+        width: 46
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09be1b214a2f5430800000000000000
+      internalID: 3773781472144439563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_99
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 485
+        width: 89
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0898e8c08c713240800000000000000
+      internalID: 4769730372930410506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_100
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 508
+        width: 46
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c2d7b0c4aa5bbf0800000000000000
+      internalID: -309153755818021837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_101
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 511
+        width: 46
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae89caf8be909e450800000000000000
+      internalID: 6118432476091947242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_102
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 485
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d543349341c6fbaf0800000000000000
+      internalID: -378465009559980963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_103
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 506
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd024cff14c54b50800000000000000
+      internalID: 6576878472499695058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_104
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 508
+        width: 46
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74cd0e1921a688480800000000000000
+      internalID: -8896744435881026489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_105
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 503
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c217b75d728a88ac0800000000000000
+      internalID: -3852644592176631508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_106
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 511
+        width: 46
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3a4e8114a8d2330800000000000000
+      internalID: 3687755682081448924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_107
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 485
+        width: 89
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f383f4edf7ef030800000000000000
+      internalID: 3530399750693601131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_108
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 508
+        width: 46
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d37bcfdb8a1cfe0800000000000000
+      internalID: -1170468894197465708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_109
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 511
+        width: 46
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9315da92e8e0c680800000000000000
+      internalID: -8736727217140853862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_110
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 485
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179ddfa5f4b04a200800000000000000
+      internalID: 190289519713311089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_111
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 506
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be700feeb58735860800000000000000
+      internalID: 7517484539257554923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_112
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 485
+        width: 50
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d56c91efb42f3fd0800000000000000
+      internalID: -2360127273176373806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_113
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 481
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c5c9881a5a00ce0800000000000000
+      internalID: -1440969767558292415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_114
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 499
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b24500841048a2b0800000000000000
+      internalID: -5573134082079636816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_115
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 485
+        width: 50
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5736d3eb43582f0800000000000000
+      internalID: -971312152950114882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_116
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 481
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a1abf14d19e0450800000000000000
+      internalID: 6056938889111280213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_117
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 499
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b873ad6e6e5c9e0800000000000000
+      internalID: -1601620213282403523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_118
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 95
+        width: 281
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985cd0cee4674a2a0800000000000000
+      internalID: -6727121862044826231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_119
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 230
+        width: 149
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6631395bd8f4535e0800000000000000
+      internalID: -1930549395203091610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_120
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 454
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf2ea7c95cb852a0800000000000000
+      internalID: -6748436947826495539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_121
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 457
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2243b02da53543f0800000000000000
+      internalID: -917267931405794773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_122
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 466
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15a3aaba4cd36360800000000000000
+      internalID: 7161810045966198046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_123
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 454
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844eb477c75562f00800000000000000
+      internalID: 1091653952749691976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_124
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 457
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34447ec3e30fb2f90800000000000000
+      internalID: -6977219047580023741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_125
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 466
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0452f5cf24e2ff050800000000000000
+      internalID: 5836434507332265280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_126
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 461
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6825e6faeec0ba7e0800000000000000
+      internalID: -1753293410645683578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_127
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 454
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3f3b3b633589500800000000000000
+      internalID: 403163661057913827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_128
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 457
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b92cca462d2c1970800000000000000
+      internalID: 8726899820424079796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_129
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 466
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70fcb70738107dec0800000000000000
+      internalID: -3542360917864100089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_130
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 454
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b99bbcb9d5df2e30800000000000000
+      internalID: 4481035285407963577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_131
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 457
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b108da549791e3200800000000000000
+      internalID: 161594645282652187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_132
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 466
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e28ab549f480f730800000000000000
+      internalID: 4030867872648168162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_133
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 461
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ad658e63877de20800000000000000
+      internalID: 3375298622959049373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_134
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 445
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51eabf8de2215b270800000000000000
+      internalID: 8265532683526581781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_135
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 434
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1283b7795bd765d30800000000000000
+      internalID: 4419858303194708001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_136
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 439
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8f62ac865628ff0800000000000000
+      internalID: -35354346322986837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_137
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 436
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37266fc835e217250800000000000000
+      internalID: 5940580319860515443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_138
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 445
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af399d90d8b048c80800000000000000
+      internalID: -8321513511090285574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_139
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 434
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797c0d5a5a6eb6200800000000000000
+      internalID: 174486609709811607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_140
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 439
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5a71f4e179fb400800000000000000
+      internalID: 342158253135209895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_141
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 436
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251a6ab650aac3a00800000000000000
+      internalID: 737651379239559506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_142
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 440
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b00251075945f60800000000000000
+      internalID: 8022201144876993309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_143
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 436
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74188961e73f55af0800000000000000
+      internalID: -408152468336639673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_144
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 443
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7a156a7ad023aa0800000000000000
+      internalID: -6182864324725200923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_145
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 445
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2b494b48df15a90800000000000000
+      internalID: -7326796372347931971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_146
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 434
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193883b38cc3761c0800000000000000
+      internalID: -4510569671103577199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_147
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 439
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c157ec29bb790f0800000000000000
+      internalID: -1110212543920137117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_148
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 436
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3125436ddfc1bd0800000000000000
+      internalID: -2657970583612812378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_149
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 445
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5cba93b14bd0f40800000000000000
+      internalID: 5696407132718220772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_150
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 434
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6481f6a8401c8380800000000000000
+      internalID: -8967774853776964500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_151
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 439
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215ba587830b9d220800000000000000
+      internalID: 2511232023819629842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_152
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 436
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece6dedc39bbbe600800000000000000
+      internalID: 498698427244048078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_153
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 440
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938109eb82088e0f0800000000000000
+      internalID: -1087478397525813191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_154
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 436
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8471387d7a9f8a0800000000000000
+      internalID: -6270796462077556486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_155
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 443
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1330c6f97668760800000000000000
+      internalID: 7459763767195414945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_156
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 413
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3ef9ef809e19b70800000000000000
+      internalID: 8904154163129082834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_157
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 410
+        width: 38
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39793eb07024dd70800000000000000
+      internalID: 9066907618403514687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_158
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 413
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162d51ed9a918ad00800000000000000
+      internalID: 984064735946592865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_159
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 422
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbd31ed101edc9d0800000000000000
+      internalID: -2752296399116444749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_160
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 406
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b16c289fba3fd10800000000000000
+      internalID: 2158257734569827151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_161
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 413
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbd646c4b58d58b0800000000000000
+      internalID: -5161822586429580348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_162
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 410
+        width: 38
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e99239a388d1f80800000000000000
+      internalID: -8134195566802788820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_163
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 413
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3daa70205a9ceda50800000000000000
+      internalID: 6547892618784123603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_164
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 422
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08ae61f4cea2a670800000000000000
+      internalID: 8548587203590006798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_165
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 406
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95de2d6f005b50570800000000000000
+      internalID: 8432344893066767705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_166
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 409
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f92121314b29aa80800000000000000
+      internalID: -8455179266414269961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_167
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 409
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14e86a54efa875d0800000000000000
+      internalID: -3064506151121394657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_168
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 385
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6fa790a461249e0800000000000000
+      internalID: -1638722807166994693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_169
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 409
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7529b7ffe67065c50800000000000000
+      internalID: 6653513672800571991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_170
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 409
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cad16ae4465cf6e0800000000000000
+      internalID: -1802470896864994617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_171
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 385
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85b58c08ac26cd80800000000000000
+      internalID: -8230842168696785521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_172
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 392
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff2ec743fccae9f0800000000000000
+      internalID: -438312668461387781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_173
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 392
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871024a01be43d9d0800000000000000
+      internalID: -2750768425104965256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_174
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 388
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5ccf418cdb3fbb0800000000000000
+      internalID: -4903366902233119328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_175
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 392
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ffa2e2d8000a1d0800000000000000
+      internalID: -3341670317143949432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_176
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 392
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e24a7019db6c4b80800000000000000
+      internalID: -8409227824179035421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_177
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 388
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56790f3189667f00800000000000000
+      internalID: 1114193961650058845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_178
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 365
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caddf08cebdde9b50800000000000000
+      internalID: 6601957915241733548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_179
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 356
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9222bf5b7b5f710800000000000000
+      internalID: 1726488024396737016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_180
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 361
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8bda42ff3184b1b0800000000000000
+      internalID: -5641742321540473970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_181
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 365
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec6712e9d89adc10800000000000000
+      internalID: 2079142239553416421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_182
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 356
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9716ff41b3ace930800000000000000
+      internalID: 4173890936611674014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_183
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 361
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32c66ddedb0d4dd0800000000000000
+      internalID: -2500329166295612870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_184
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 344
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d30d2719af0cbc0800000000000000
+      internalID: -3764733785878282942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_185
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 344
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063736925efd2e050800000000000000
+      internalID: 5828467043105731424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_186
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 344
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea236d308612c0640800000000000000
+      internalID: 5047446013000168110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_187
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 344
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089107ab4fb1a9ff0800000000000000
+      internalID: -28679709710608000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_188
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 308
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c445f66df998cf0800000000000000
+      internalID: -249492561002738667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_189
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 314
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553337ed0fdf13a80800000000000000
+      internalID: -8488724611650604203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_190
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 313
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18004c7389aa7cb70800000000000000
+      internalID: 8919285157777899649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_191
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 295
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d9fb06e16b59390800000000000000
+      internalID: -7812137737015812844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_192
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 317
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9103fdca741bb3aa0800000000000000
+      internalID: -6180151142234771431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_193
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 308
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe416abe8a16b3330800000000000000
+      internalID: 3691651697696183535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_194
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 314
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806767dec662b87d0800000000000000
+      internalID: -2915194084509977080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_195
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 313
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf595fadeb8339c0800000000000000
+      internalID: -3948658595308412991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_196
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 295
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c99476c93c2b640800000000000000
+      internalID: 5094349205024644247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_197
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 307
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15a20081dda6c2c0800000000000000
+      internalID: -4411647669655395041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_198
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 218
+        width: 66
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5293b9bfc055b5df0800000000000000
+      internalID: -190465044983891675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_199
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 133
+        width: 50
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04333a333f9b20e40800000000000000
+      internalID: 5621259739106325312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_200
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 133
+        width: 236
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cbaac3a1695059d0800000000000000
+      internalID: -2787629893447668795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_201
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 133
+        width: 50
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb193066cd1310df0800000000000000
+      internalID: -215836484462997058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_202
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 203
+        width: 93
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f876b19ba88b7b0f0800000000000000
+      internalID: -1101208677918218353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_203
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 247
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64be322a7f9b6b630800000000000000
+      internalID: 3942542997037771590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_204
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 253
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8962d0cd4fb5db080800000000000000
+      internalID: -9170072159034464616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_205
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 193
+        width: 65
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38eb79d670d2f8c50800000000000000
+      internalID: 6669599083085676163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_206
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 110
+        width: 97
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd023c3bd0be367f0800000000000000
+      internalID: -620393879563984673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_207
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 125
+        width: 109
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5df60d779c42a40800000000000000
+      internalID: 5342616574403532265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_208
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 122
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487602d63354aa180800000000000000
+      internalID: -9103387609599547516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTirion_209
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 82
+        width: 107
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd25a6ec604ff0af0800000000000000
+      internalID: -427855129506852133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GrassTirion_0: 3577835877752853003
+      GrassTirion_1: -7618341337664897486
+      GrassTirion_10: -3189665455903995454
+      GrassTirion_100: -309153755818021837
+      GrassTirion_101: 6118432476091947242
+      GrassTirion_102: -378465009559980963
+      GrassTirion_103: 6576878472499695058
+      GrassTirion_104: -8896744435881026489
+      GrassTirion_105: -3852644592176631508
+      GrassTirion_106: 3687755682081448924
+      GrassTirion_107: 3530399750693601131
+      GrassTirion_108: -1170468894197465708
+      GrassTirion_109: -8736727217140853862
+      GrassTirion_11: 6289022567066993663
+      GrassTirion_110: 190289519713311089
+      GrassTirion_111: 7517484539257554923
+      GrassTirion_112: -2360127273176373806
+      GrassTirion_113: -1440969767558292415
+      GrassTirion_114: -5573134082079636816
+      GrassTirion_115: -971312152950114882
+      GrassTirion_116: 6056938889111280213
+      GrassTirion_117: -1601620213282403523
+      GrassTirion_118: -6727121862044826231
+      GrassTirion_119: -1930549395203091610
+      GrassTirion_12: 2043829454755557056
+      GrassTirion_120: -6748436947826495539
+      GrassTirion_121: -917267931405794773
+      GrassTirion_122: 7161810045966198046
+      GrassTirion_123: 1091653952749691976
+      GrassTirion_124: -6977219047580023741
+      GrassTirion_125: 5836434507332265280
+      GrassTirion_126: -1753293410645683578
+      GrassTirion_127: 403163661057913827
+      GrassTirion_128: 8726899820424079796
+      GrassTirion_129: -3542360917864100089
+      GrassTirion_13: -1760543752642344207
+      GrassTirion_130: 4481035285407963577
+      GrassTirion_131: 161594645282652187
+      GrassTirion_132: 4030867872648168162
+      GrassTirion_133: 3375298622959049373
+      GrassTirion_134: 8265532683526581781
+      GrassTirion_135: 4419858303194708001
+      GrassTirion_136: -35354346322986837
+      GrassTirion_137: 5940580319860515443
+      GrassTirion_138: -8321513511090285574
+      GrassTirion_139: 174486609709811607
+      GrassTirion_14: 8411649545847607379
+      GrassTirion_140: 342158253135209895
+      GrassTirion_141: 737651379239559506
+      GrassTirion_142: 8022201144876993309
+      GrassTirion_143: -408152468336639673
+      GrassTirion_144: -6182864324725200923
+      GrassTirion_145: -7326796372347931971
+      GrassTirion_146: -4510569671103577199
+      GrassTirion_147: -1110212543920137117
+      GrassTirion_148: -2657970583612812378
+      GrassTirion_149: 5696407132718220772
+      GrassTirion_15: -8903588972345343380
+      GrassTirion_150: -8967774853776964500
+      GrassTirion_151: 2511232023819629842
+      GrassTirion_152: 498698427244048078
+      GrassTirion_153: -1087478397525813191
+      GrassTirion_154: -6270796462077556486
+      GrassTirion_155: 7459763767195414945
+      GrassTirion_156: 8904154163129082834
+      GrassTirion_157: 9066907618403514687
+      GrassTirion_158: 984064735946592865
+      GrassTirion_159: -2752296399116444749
+      GrassTirion_16: 1138920103512843150
+      GrassTirion_160: 2158257734569827151
+      GrassTirion_161: -5161822586429580348
+      GrassTirion_162: -8134195566802788820
+      GrassTirion_163: 6547892618784123603
+      GrassTirion_164: 8548587203590006798
+      GrassTirion_165: 8432344893066767705
+      GrassTirion_166: -8455179266414269961
+      GrassTirion_167: -3064506151121394657
+      GrassTirion_168: -1638722807166994693
+      GrassTirion_169: 6653513672800571991
+      GrassTirion_17: -2231882899186748661
+      GrassTirion_170: -1802470896864994617
+      GrassTirion_171: -8230842168696785521
+      GrassTirion_172: -438312668461387781
+      GrassTirion_173: -2750768425104965256
+      GrassTirion_174: -4903366902233119328
+      GrassTirion_175: -3341670317143949432
+      GrassTirion_176: -8409227824179035421
+      GrassTirion_177: 1114193961650058845
+      GrassTirion_178: 6601957915241733548
+      GrassTirion_179: 1726488024396737016
+      GrassTirion_18: 6436474393280014834
+      GrassTirion_180: -5641742321540473970
+      GrassTirion_181: 2079142239553416421
+      GrassTirion_182: 4173890936611674014
+      GrassTirion_183: -2500329166295612870
+      GrassTirion_184: -3764733785878282942
+      GrassTirion_185: 5828467043105731424
+      GrassTirion_186: 5047446013000168110
+      GrassTirion_187: -28679709710608000
+      GrassTirion_188: -249492561002738667
+      GrassTirion_189: -8488724611650604203
+      GrassTirion_19: 9093315361406777443
+      GrassTirion_190: 8919285157777899649
+      GrassTirion_191: -7812137737015812844
+      GrassTirion_192: -6180151142234771431
+      GrassTirion_193: 3691651697696183535
+      GrassTirion_194: -2915194084509977080
+      GrassTirion_195: -3948658595308412991
+      GrassTirion_196: 5094349205024644247
+      GrassTirion_197: -4411647669655395041
+      GrassTirion_198: -190465044983891675
+      GrassTirion_199: 5621259739106325312
+      GrassTirion_2: 5713464884687975619
+      GrassTirion_20: 4681679311123204198
+      GrassTirion_200: -2787629893447668795
+      GrassTirion_201: -215836484462997058
+      GrassTirion_202: -1101208677918218353
+      GrassTirion_203: 3942542997037771590
+      GrassTirion_204: -9170072159034464616
+      GrassTirion_205: 6669599083085676163
+      GrassTirion_206: -620393879563984673
+      GrassTirion_207: 5342616574403532265
+      GrassTirion_208: -9103387609599547516
+      GrassTirion_209: -427855129506852133
+      GrassTirion_21: 3253102553704527544
+      GrassTirion_22: 4147014000630413878
+      GrassTirion_23: 8197174430370493152
+      GrassTirion_24: -5999875356250884033
+      GrassTirion_25: 6014363517111619377
+      GrassTirion_26: 4396482375874330473
+      GrassTirion_27: -2230345825562072027
+      GrassTirion_28: 2391584749502952424
+      GrassTirion_29: -6560417612853237328
+      GrassTirion_3: -217123267645980433
+      GrassTirion_30: -8227226136060699076
+      GrassTirion_31: 2229112146646943407
+      GrassTirion_32: -5009369103424462670
+      GrassTirion_33: 8397991513483649267
+      GrassTirion_34: -3819705965410753626
+      GrassTirion_35: -8267316965558326523
+      GrassTirion_36: -1815107939414725462
+      GrassTirion_37: -8658273914394812589
+      GrassTirion_38: -7997114457394843945
+      GrassTirion_39: -8076068579556401930
+      GrassTirion_4: -7827126417829316288
+      GrassTirion_40: -4082472978263934841
+      GrassTirion_41: -2082983577968427168
+      GrassTirion_42: 1177391859234191465
+      GrassTirion_43: -4483287034252296279
+      GrassTirion_44: -7041167902730728447
+      GrassTirion_45: -4998630691405691338
+      GrassTirion_46: -8937421492694194041
+      GrassTirion_47: 7216386371853204235
+      GrassTirion_48: 140816569612024046
+      GrassTirion_49: 1464562180061951597
+      GrassTirion_5: -5309455917467106099
+      GrassTirion_50: -8975446134989039915
+      GrassTirion_51: -8497915626584378082
+      GrassTirion_52: -5182045198127651572
+      GrassTirion_53: 3454539352221460139
+      GrassTirion_54: -5019500788651238827
+      GrassTirion_55: 560169331744978341
+      GrassTirion_56: -1670490468048650350
+      GrassTirion_57: -2077012012375284629
+      GrassTirion_58: 4036070007361625659
+      GrassTirion_59: 153509031818857008
+      GrassTirion_6: 2576352898599425744
+      GrassTirion_60: -4614530723050748415
+      GrassTirion_61: 1382468482484799354
+      GrassTirion_62: -8925423000294957902
+      GrassTirion_63: -4345211782447345444
+      GrassTirion_64: 6862932329202280381
+      GrassTirion_65: -8396094442860615465
+      GrassTirion_66: 2200464248982565030
+      GrassTirion_67: -8915297802182592695
+      GrassTirion_68: 8098984076890807505
+      GrassTirion_69: -1621093702159099353
+      GrassTirion_7: -8178662874903513615
+      GrassTirion_70: -3671583003225791109
+      GrassTirion_71: 8710296293317699216
+      GrassTirion_72: -190608097390162091
+      GrassTirion_73: -857981712831945857
+      GrassTirion_74: 3028522919647447551
+      GrassTirion_75: 729938201932749555
+      GrassTirion_76: -6197464059666188703
+      GrassTirion_77: 7597129112277494068
+      GrassTirion_78: -7013471773007655743
+      GrassTirion_79: 4991718516939221618
+      GrassTirion_8: 6028085681272924756
+      GrassTirion_80: 7786011114330642629
+      GrassTirion_81: 3558965230103313987
+      GrassTirion_82: -8753104767914836550
+      GrassTirion_83: 995989016993148059
+      GrassTirion_84: 8237406128154582476
+      GrassTirion_85: -3528538645865810014
+      GrassTirion_86: 335989254752256722
+      GrassTirion_87: -1784119566710080757
+      GrassTirion_88: -2734262457139202333
+      GrassTirion_89: -5613386639176168229
+      GrassTirion_9: -4260870264056668909
+      GrassTirion_90: -1018021304150606679
+      GrassTirion_91: 5904447234838804636
+      GrassTirion_92: 7655465150200409881
+      GrassTirion_93: -1891828000349227896
+      GrassTirion_94: 8061609836038314703
+      GrassTirion_95: 6813979274699508263
+      GrassTirion_96: 993280154550327179
+      GrassTirion_97: 7082486898415016217
+      GrassTirion_98: 3773781472144439563
+      GrassTirion_99: 4769730372930410506
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
