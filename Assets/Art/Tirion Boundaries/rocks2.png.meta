@@ -1,0 +1,3525 @@
+fileFormatVersion: 2
+guid: 99d4f2f4b90479d46979db2bbec24f9e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8726904330242532414
+    second: rocks2_0
+  - first:
+      213: 49461173754034318
+    second: rocks2_1
+  - first:
+      213: 19255745974337637
+    second: rocks2_2
+  - first:
+      213: 6834884809498716385
+    second: rocks2_3
+  - first:
+      213: 6462924504896119951
+    second: rocks2_4
+  - first:
+      213: -3232881874979951454
+    second: rocks2_5
+  - first:
+      213: 472330752190525580
+    second: rocks2_6
+  - first:
+      213: 6900346732598261710
+    second: rocks2_7
+  - first:
+      213: 8346293590516800072
+    second: rocks2_8
+  - first:
+      213: 6620395350305859518
+    second: rocks2_9
+  - first:
+      213: -6191738481348185012
+    second: rocks2_10
+  - first:
+      213: -4089940363143206298
+    second: rocks2_11
+  - first:
+      213: -2843599183597535814
+    second: rocks2_12
+  - first:
+      213: 5755148540938282381
+    second: rocks2_13
+  - first:
+      213: -6149262759653204894
+    second: rocks2_14
+  - first:
+      213: -7598659081150755900
+    second: rocks2_15
+  - first:
+      213: 7164942704965195097
+    second: rocks2_16
+  - first:
+      213: -8380010137313605825
+    second: rocks2_17
+  - first:
+      213: 3542734961465001136
+    second: rocks2_18
+  - first:
+      213: 8240977572772127815
+    second: rocks2_19
+  - first:
+      213: 7145697676907049869
+    second: rocks2_20
+  - first:
+      213: -8746883536044089982
+    second: rocks2_21
+  - first:
+      213: -4981753475270014098
+    second: rocks2_22
+  - first:
+      213: 347765795172151286
+    second: rocks2_23
+  - first:
+      213: 5140892885521688905
+    second: rocks2_24
+  - first:
+      213: 6719184521414651330
+    second: rocks2_25
+  - first:
+      213: -9113279708934442882
+    second: rocks2_26
+  - first:
+      213: 4789714346742034815
+    second: rocks2_27
+  - first:
+      213: 3209177514575361775
+    second: rocks2_28
+  - first:
+      213: 7745419797739743047
+    second: rocks2_29
+  - first:
+      213: -4456728304301857844
+    second: rocks2_30
+  - first:
+      213: -3986896780738587915
+    second: rocks2_31
+  - first:
+      213: -6648189756021455897
+    second: rocks2_32
+  - first:
+      213: 9118977585597192637
+    second: rocks2_33
+  - first:
+      213: -7775209347353384618
+    second: rocks2_34
+  - first:
+      213: 6398168233767820004
+    second: rocks2_35
+  - first:
+      213: 4790847754781649347
+    second: rocks2_36
+  - first:
+      213: 3987833697757710354
+    second: rocks2_37
+  - first:
+      213: 9015750177115260902
+    second: rocks2_38
+  - first:
+      213: 6086899355268598979
+    second: rocks2_39
+  - first:
+      213: -3829257544191348482
+    second: rocks2_40
+  - first:
+      213: -408271563035278074
+    second: rocks2_41
+  - first:
+      213: 3767599752144586515
+    second: rocks2_42
+  - first:
+      213: 4959840116900320250
+    second: rocks2_43
+  - first:
+      213: 3401239102837596743
+    second: rocks2_44
+  - first:
+      213: -1790310332260984819
+    second: rocks2_45
+  - first:
+      213: 5057245572635979722
+    second: rocks2_46
+  - first:
+      213: -5727951886915179192
+    second: rocks2_47
+  - first:
+      213: -4417949955646990297
+    second: rocks2_48
+  - first:
+      213: 1977052170342448971
+    second: rocks2_49
+  - first:
+      213: -5721815798949857387
+    second: rocks2_50
+  - first:
+      213: 5041325825217427570
+    second: rocks2_51
+  - first:
+      213: 925335615859248100
+    second: rocks2_52
+  - first:
+      213: 7630577510775869468
+    second: rocks2_53
+  - first:
+      213: -834317740056330509
+    second: rocks2_54
+  - first:
+      213: -8431410887852978239
+    second: rocks2_55
+  - first:
+      213: 4537304177508736458
+    second: rocks2_56
+  - first:
+      213: 3635978618980098579
+    second: rocks2_57
+  - first:
+      213: 7956985387788912025
+    second: rocks2_58
+  - first:
+      213: -3905918936088345545
+    second: rocks2_59
+  - first:
+      213: 7705545769047890000
+    second: rocks2_60
+  - first:
+      213: -1335762386182148938
+    second: rocks2_61
+  - first:
+      213: -4468493459632433465
+    second: rocks2_62
+  - first:
+      213: -2982479169499479668
+    second: rocks2_63
+  - first:
+      213: 3534458353346678052
+    second: rocks2_64
+  - first:
+      213: -1470912108954823225
+    second: rocks2_65
+  - first:
+      213: 448467180141637982
+    second: rocks2_66
+  - first:
+      213: 3803392899548757538
+    second: rocks2_67
+  - first:
+      213: -4254886135582560416
+    second: rocks2_68
+  - first:
+      213: 2128236556318621025
+    second: rocks2_69
+  - first:
+      213: 7147701591587933285
+    second: rocks2_70
+  - first:
+      213: -6138358128391380882
+    second: rocks2_71
+  - first:
+      213: 1733036166091856066
+    second: rocks2_72
+  - first:
+      213: -5985569177286875117
+    second: rocks2_73
+  - first:
+      213: 3199774817561401718
+    second: rocks2_74
+  - first:
+      213: 8930383217322981270
+    second: rocks2_75
+  - first:
+      213: -2601729494597344011
+    second: rocks2_76
+  - first:
+      213: -3635768820667662088
+    second: rocks2_77
+  - first:
+      213: 2172045173402253490
+    second: rocks2_78
+  - first:
+      213: -2603369448440597287
+    second: rocks2_79
+  - first:
+      213: -813328712463065114
+    second: rocks2_80
+  - first:
+      213: -7372412343475698429
+    second: rocks2_81
+  - first:
+      213: -3258775261261971491
+    second: rocks2_82
+  - first:
+      213: 5667588419172896674
+    second: rocks2_83
+  - first:
+      213: -8839845755858105236
+    second: rocks2_84
+  - first:
+      213: 5390194310249784095
+    second: rocks2_85
+  - first:
+      213: 1763374249921527971
+    second: rocks2_86
+  - first:
+      213: 7917684572432212272
+    second: rocks2_87
+  - first:
+      213: 2451897734369992723
+    second: rocks2_88
+  - first:
+      213: -425822354185001772
+    second: rocks2_89
+  - first:
+      213: -4418840954909619844
+    second: rocks2_90
+  - first:
+      213: 8947304716554248940
+    second: rocks2_91
+  - first:
+      213: -8426429206276676277
+    second: rocks2_92
+  - first:
+      213: -6044722628347465710
+    second: rocks2_93
+  - first:
+      213: 6160031012113388386
+    second: rocks2_94
+  - first:
+      213: 5913603597974548099
+    second: rocks2_95
+  - first:
+      213: 6152667630616376549
+    second: rocks2_96
+  - first:
+      213: 2423545989577136502
+    second: rocks2_97
+  - first:
+      213: -2551711631535202162
+    second: rocks2_98
+  - first:
+      213: -1596399407883995651
+    second: rocks2_99
+  - first:
+      213: -7916734751457235974
+    second: rocks2_100
+  - first:
+      213: -2023440175126700405
+    second: rocks2_101
+  - first:
+      213: 5885577250597074814
+    second: rocks2_102
+  - first:
+      213: 3541839767791007234
+    second: rocks2_103
+  - first:
+      213: 1641987641165705914
+    second: rocks2_104
+  - first:
+      213: 8524518282110337120
+    second: rocks2_105
+  - first:
+      213: -6537166666737454125
+    second: rocks2_106
+  - first:
+      213: 2487235887329879807
+    second: rocks2_107
+  - first:
+      213: 5298022001470416941
+    second: rocks2_108
+  - first:
+      213: -8090532967924867588
+    second: rocks2_109
+  - first:
+      213: -7589146341016862023
+    second: rocks2_110
+  - first:
+      213: 8325344451263102692
+    second: rocks2_111
+  - first:
+      213: 3658072006002160446
+    second: rocks2_112
+  - first:
+      213: -1571822237977269619
+    second: rocks2_113
+  - first:
+      213: 989482567946464128
+    second: rocks2_114
+  - first:
+      213: -7077771382877931437
+    second: rocks2_115
+  - first:
+      213: 5070227049167060562
+    second: rocks2_116
+  - first:
+      213: -1164098596313636775
+    second: rocks2_117
+  - first:
+      213: 3893656199536925291
+    second: rocks2_118
+  - first:
+      213: 574196931749475544
+    second: rocks2_119
+  - first:
+      213: -5164167306009579985
+    second: rocks2_120
+  - first:
+      213: -5832078039511471060
+    second: rocks2_121
+  - first:
+      213: -5610406658316240481
+    second: rocks2_122
+  - first:
+      213: 4713803139014744520
+    second: rocks2_123
+  - first:
+      213: -4740416006283312999
+    second: rocks2_124
+  - first:
+      213: 508239158620472000
+    second: rocks2_125
+  - first:
+      213: 5726043219451694223
+    second: rocks2_126
+  - first:
+      213: 203385146890197439
+    second: rocks2_127
+  - first:
+      213: 5552052587507175792
+    second: rocks2_128
+  - first:
+      213: 6364360645905409081
+    second: rocks2_129
+  - first:
+      213: 6221919953121757197
+    second: rocks2_130
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rocks2_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 673
+        width: 92
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb531fafbec3e680800000000000000
+      internalID: -8726904330242532414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 673
+        width: 93
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8878cbeca8bfa000800000000000000
+      internalID: 49461173754034318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_2
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 674
+        width: 100
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5608faabff8644000800000000000000
+      internalID: 19255745974337637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_3
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 718
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e862ee75836ade50800000000000000
+      internalID: 6834884809498716385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_4
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 668
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84208c589be0b950800000000000000
+      internalID: 6462924504896119951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_5
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 718
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac6501301f7223d0800000000000000
+      internalID: -3232881874979951454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_6
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 670
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c803fcc015e0e8600800000000000000
+      internalID: 472330752190525580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_7
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 718
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7fb8f2bc4f2cf50800000000000000
+      internalID: 6900346732598261710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_8
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 668
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a9fddcccdf3d370800000000000000
+      internalID: 8346293590516800072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_9
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 718
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7e0a7ae7e50eb50800000000000000
+      internalID: 6620395350305859518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 670
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44ff1d08a6821aa0800000000000000
+      internalID: -6191738481348185012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_11
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 718
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a215eb8ec9d37c0800000000000000
+      internalID: -4089940363143206298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_12
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 668
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdf31acb918988d0800000000000000
+      internalID: -2843599183597535814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_13
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 718
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85eb3c1b156edf40800000000000000
+      internalID: 5755148540938282381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_14
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 668
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c155ca91e69aaa0800000000000000
+      internalID: -6149262759653204894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_15
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 718
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb86ba33d32c8690800000000000000
+      internalID: -7598659081150755900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_16
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 668
+        width: 98
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9551a7dbd6dfe6360800000000000000
+      internalID: 7164942704965195097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_17
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 718
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f370047ed2934bb80800000000000000
+      internalID: -8380010137313605825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_18
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 717
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b48a7f5da25a2130800000000000000
+      internalID: 3542734961465001136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_19
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 670
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7442b0b9075dd5270800000000000000
+      internalID: 8240977572772127815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_20
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 717
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83f0687d2e9a2360800000000000000
+      internalID: 7145697676907049869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_21
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 670
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d116654c3dc9680800000000000000
+      internalID: -8746883536044089982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_22
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 575
+        width: 61
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b86f3db914ddab0800000000000000
+      internalID: -4981753475270014098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_23
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 620
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff644ee52383d400800000000000000
+      internalID: 347765795172151286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_24
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 622
+        width: 48
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9496add77de185740800000000000000
+      internalID: 5140892885521688905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_25
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 620
+        width: 43
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd2933f8b65f3d50800000000000000
+      internalID: 6719184521414651330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_26
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 622
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70ff229360278180800000000000000
+      internalID: -9113279708934442882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_27
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 619
+        width: 99
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71b62542db787240800000000000000
+      internalID: 4789714346742034815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_28
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 626
+        width: 25
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe67f6152f9498c20800000000000000
+      internalID: 3209177514575361775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_29
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 623
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7472e80e4424d7b60800000000000000
+      internalID: 7745419797739743047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_30
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 574
+        width: 94
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3a8a158358622c0800000000000000
+      internalID: -4456728304301857844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_31
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 572
+        width: 99
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f29deb5082bba8c0800000000000000
+      internalID: -3986896780738587915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_32
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 572
+        width: 96
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e343f8f3a2ecb3a0800000000000000
+      internalID: -6648189756021455897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_33
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 573
+        width: 99
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db91548bccd1d8e70800000000000000
+      internalID: 9118977585597192637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_34
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 478
+        width: 43
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65964bc1b48e81490800000000000000
+      internalID: -7775209347353384618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_35
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 477
+        width: 43
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea5be21c1cdac850800000000000000
+      internalID: 6398168233767820004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_36
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 524
+        width: 99
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9ecb466a28c7240800000000000000
+      internalID: 4790847754781649347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_37
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 574
+        width: 97
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2184e22ae91a75730800000000000000
+      internalID: 3987833697757710354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_38
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 571
+        width: 97
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7ce92c4016e1d70800000000000000
+      internalID: 9015750177115260902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_39
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 523
+        width: 97
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccc65eb6b2097450800000000000000
+      internalID: 6086899355268598979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_40
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 572
+        width: 43
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef07df44d8ebbdac0800000000000000
+      internalID: -3829257544191348482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_41
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 572
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60583613d27855af0800000000000000
+      internalID: -408271563035278074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_42
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 475
+        width: 187
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3178d625304394430800000000000000
+      internalID: 3767599752144586515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_43
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 526
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af35396de44e4d440800000000000000
+      internalID: 4959840116900320250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_44
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 479
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742adc881f0a33f20800000000000000
+      internalID: 3401239102837596743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_45
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 533
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d085fdffc3a8727e0800000000000000
+      internalID: -1790310332260984819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_46
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 530
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf62eacd02fe2640800000000000000
+      internalID: 5057245572635979722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_47
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 535
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d64e95b1a3280b0800000000000000
+      internalID: -5727951886915179192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_48
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 529
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72855323ce940b2c0800000000000000
+      internalID: -4417949955646990297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_49
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 530
+        width: 42
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f3dab5976ef6b10800000000000000
+      internalID: 1977052170342448971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_50
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 487
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5973069a8d60890b0800000000000000
+      internalID: -5721815798949857387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_51
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 478
+        width: 41
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2787611c02366f540800000000000000
+      internalID: 5041325825217427570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_52
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 477
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebce4907d377dc00800000000000000
+      internalID: 925335615859248100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_53
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 477
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1051e841d145e960800000000000000
+      internalID: 7630577510775869468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_54
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 487
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3feb2229f68eb64f0800000000000000
+      internalID: -834317740056330509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_55
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 504
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf8922187c9dfa80800000000000000
+      internalID: -8431410887852978239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_56
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 480
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acddd4a1c1eb7fe30800000000000000
+      internalID: 4537304177508736458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_57
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 482
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312693b2a47957230800000000000000
+      internalID: 3635978618980098579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_58
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 481
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995c1226d04ec6e60800000000000000
+      internalID: 7956985387788912025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_59
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 480
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7348bfc0c636bc9c0800000000000000
+      internalID: -3905918936088345545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_60
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 482
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0581d9c1d099fea60800000000000000
+      internalID: 7705545769047890000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_61
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 383
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bce84bdf2b667de0800000000000000
+      internalID: -1335762386182148938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_62
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 430
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6d371afd8bcf1c0800000000000000
+      internalID: -4468493459632433465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_63
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 430
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c814bf74ffa1c96d0800000000000000
+      internalID: -2982479169499479668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_64
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 384
+        width: 32
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d04a0652bec0130800000000000000
+      internalID: 3534458353346678052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_65
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 384
+        width: 50
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c55de9ea35469be0800000000000000
+      internalID: -1470912108954823225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_66
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 290
+        width: 52
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5173c53686493600800000000000000
+      internalID: 448467180141637982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_67
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 430
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22eb8ded0bd58c430800000000000000
+      internalID: 3803392899548757538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_68
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 381
+        width: 93
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06fedd06a9b93f4c0800000000000000
+      internalID: -4254886135582560416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_69
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 432
+        width: 32
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d3f514fd3098d10800000000000000
+      internalID: 2128236556318621025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_70
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 381
+        width: 92
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56cc7173abcb13360800000000000000
+      internalID: 7147701591587933285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_71
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 385
+        width: 94
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60a91dfdcb20daa0800000000000000
+      internalID: -6138358128391380882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_72
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 382
+        width: 98
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c85fc6063bfc0810800000000000000
+      internalID: 1733036166091856066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_73
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 333
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318e941db8cfeeca0800000000000000
+      internalID: -5985569177286875117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_74
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 333
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679dcf15e32e76c20800000000000000
+      internalID: 3199774817561401718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_75
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 381
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69775a098381feb70800000000000000
+      internalID: 8930383217322981270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_76
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 333
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f46ed82fccc4ebd0800000000000000
+      internalID: -2601729494597344011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_77
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 381
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0c9ae45872b8dc0800000000000000
+      internalID: -3635768820667662088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_78
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 332
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b83eb4c397a42e10800000000000000
+      internalID: 2172045173402253490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_79
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 334
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4f796a749fedbd0800000000000000
+      internalID: -2603369448440597287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_80
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 334
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef530068d976b4f0800000000000000
+      internalID: -813328712463065114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_81
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 288
+        width: 40
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3050d69c80eefa990800000000000000
+      internalID: -7372412343475698429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_82
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 285
+        width: 46
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf36a56a2186c2d0800000000000000
+      internalID: -3258775261261971491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_83
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 190
+        width: 46
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af0be993a157ae40800000000000000
+      internalID: 5667588419172896674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_84
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 287
+        width: 97
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c45dcde1f825580800000000000000
+      internalID: -8839845755858105236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_85
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 287
+        width: 24
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1325ccaa21ddca40800000000000000
+      internalID: 5390194310249784095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_86
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 287
+        width: 26
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0c4ac9983c87810800000000000000
+      internalID: 1763374249921527971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_87
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 287
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031a96f3b2441ed60800000000000000
+      internalID: 7917684572432212272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_88
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 284
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31065baaff3e60220800000000000000
+      internalID: 2451897734369992723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_89
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 284
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4e16133dc271af0800000000000000
+      internalID: -425822354185001772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_90
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 284
+        width: 43
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c790aa3409f1da2c0800000000000000
+      internalID: -4418840954909619844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_91
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 289
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2a46f1c363b2c70800000000000000
+      internalID: 8947304716554248940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_92
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 289
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45e6e2384f4f0b80800000000000000
+      internalID: -8426429206276676277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_93
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 287
+        width: 94
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210759bbbc4dc1ca0800000000000000
+      internalID: -6044722628347465710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_94
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 192
+        width: 91
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263986a7193dc7550800000000000000
+      internalID: 6160031012113388386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_95
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 192
+        width: 91
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38eaeb70427511250800000000000000
+      internalID: 5913603597974548099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_96
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 193
+        width: 91
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4feef9c9aa26550800000000000000
+      internalID: 6152667630616376549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_97
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 192
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679519dac3a22a120800000000000000
+      internalID: 2423545989577136502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_98
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 96
+        width: 34
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80ac196acf769cd0800000000000000
+      internalID: -2551711631535202162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_99
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 191
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df53e65523378d9e0800000000000000
+      internalID: -1596399407883995651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_100
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 193
+        width: 95
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afba66e20bb122290800000000000000
+      internalID: -7916734751457235974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_101
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 192
+        width: 98
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e9151a1eb4be3e0800000000000000
+      internalID: -2023440175126700405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_102
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 191
+        width: 97
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7775f78355cda150800000000000000
+      internalID: 5885577250597074814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_103
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 144
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206f88ad084272130800000000000000
+      internalID: 3541839767791007234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_104
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 143
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2734d5f0389c610800000000000000
+      internalID: 1641987641165705914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_105
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 143
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0608286763c2d4670800000000000000
+      internalID: 8524518282110337120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_106
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 146
+        width: 43
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3f69f4d815745a0800000000000000
+      internalID: -6537166666737454125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_107
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 143
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6a6e09cdf648220800000000000000
+      internalID: 2487235887329879807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_108
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 145
+        width: 43
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2829d1b0fa568940800000000000000
+      internalID: 5298022001470416941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_109
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 96
+        width: 32
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd50439127a8bf80800000000000000
+      internalID: -8090532967924867588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_110
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 97
+        width: 96
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b20c33ac9feda690800000000000000
+      internalID: -7589146341016862023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_111
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 95
+        width: 98
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee7e4a3ba0998370800000000000000
+      internalID: 8325344451263102692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_112
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 95
+        width: 98
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e333f80bb1514c230800000000000000
+      internalID: 3658072006002160446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_113
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 95
+        width: 94
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a2e4f9004cf2ae0800000000000000
+      internalID: -1571822237977269619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_114
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 95
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08be3ed27295bbd00800000000000000
+      internalID: 989482567946464128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_115
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 93
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358b22a4d64b6cd90800000000000000
+      internalID: -7077771382877931437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_116
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 96
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25efd2453a01d5640800000000000000
+      internalID: 5070227049167060562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_117
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 95
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950e13b8e7a48dfe0800000000000000
+      internalID: -1164098596313636775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_118
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 95
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a55ea1fab090630800000000000000
+      internalID: 3893656199536925291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_119
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 97
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4fb043115f7f700800000000000000
+      internalID: 574196931749475544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 97
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2eec9432313558b0800000000000000
+      internalID: -5164167306009579985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_121
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 9
+        width: 95
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2cef883ceb401fa0800000000000000
+      internalID: -5832078039511471060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_122
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 9
+        width: 94
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99f2959ed4d322b0800000000000000
+      internalID: -5610406658316240481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_123
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 47
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9581aeafaca6140800000000000000
+      internalID: 4713803139014744520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_124
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 47
+        width: 34
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99048e112c8a63eb0800000000000000
+      internalID: -4740416006283312999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_125
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 0
+        width: 95
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2448e62d0ad0700800000000000000
+      internalID: 508239158620472000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_126
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 0
+        width: 89
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8cc3ff58fdf67f40800000000000000
+      internalID: 5726043219451694223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_127
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 0
+        width: 96
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb91bf8a6b192d200800000000000000
+      internalID: 203385146890197439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_128
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 98
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07157ac896adc0d40800000000000000
+      internalID: 5552052587507175792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_129
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 0
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934eaa1a940c25850800000000000000
+      internalID: 6364360645905409081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks2_130
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 0
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08ccb27b33b85650800000000000000
+      internalID: 6221919953121757197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rocks2_0: -8726904330242532414
+      rocks2_1: 49461173754034318
+      rocks2_10: -6191738481348185012
+      rocks2_100: -7916734751457235974
+      rocks2_101: -2023440175126700405
+      rocks2_102: 5885577250597074814
+      rocks2_103: 3541839767791007234
+      rocks2_104: 1641987641165705914
+      rocks2_105: 8524518282110337120
+      rocks2_106: -6537166666737454125
+      rocks2_107: 2487235887329879807
+      rocks2_108: 5298022001470416941
+      rocks2_109: -8090532967924867588
+      rocks2_11: -4089940363143206298
+      rocks2_110: -7589146341016862023
+      rocks2_111: 8325344451263102692
+      rocks2_112: 3658072006002160446
+      rocks2_113: -1571822237977269619
+      rocks2_114: 989482567946464128
+      rocks2_115: -7077771382877931437
+      rocks2_116: 5070227049167060562
+      rocks2_117: -1164098596313636775
+      rocks2_118: 3893656199536925291
+      rocks2_119: 574196931749475544
+      rocks2_12: -2843599183597535814
+      rocks2_120: -5164167306009579985
+      rocks2_121: -5832078039511471060
+      rocks2_122: -5610406658316240481
+      rocks2_123: 4713803139014744520
+      rocks2_124: -4740416006283312999
+      rocks2_125: 508239158620472000
+      rocks2_126: 5726043219451694223
+      rocks2_127: 203385146890197439
+      rocks2_128: 5552052587507175792
+      rocks2_129: 6364360645905409081
+      rocks2_13: 5755148540938282381
+      rocks2_130: 6221919953121757197
+      rocks2_14: -6149262759653204894
+      rocks2_15: -7598659081150755900
+      rocks2_16: 7164942704965195097
+      rocks2_17: -8380010137313605825
+      rocks2_18: 3542734961465001136
+      rocks2_19: 8240977572772127815
+      rocks2_2: 19255745974337637
+      rocks2_20: 7145697676907049869
+      rocks2_21: -8746883536044089982
+      rocks2_22: -4981753475270014098
+      rocks2_23: 347765795172151286
+      rocks2_24: 5140892885521688905
+      rocks2_25: 6719184521414651330
+      rocks2_26: -9113279708934442882
+      rocks2_27: 4789714346742034815
+      rocks2_28: 3209177514575361775
+      rocks2_29: 7745419797739743047
+      rocks2_3: 6834884809498716385
+      rocks2_30: -4456728304301857844
+      rocks2_31: -3986896780738587915
+      rocks2_32: -6648189756021455897
+      rocks2_33: 9118977585597192637
+      rocks2_34: -7775209347353384618
+      rocks2_35: 6398168233767820004
+      rocks2_36: 4790847754781649347
+      rocks2_37: 3987833697757710354
+      rocks2_38: 9015750177115260902
+      rocks2_39: 6086899355268598979
+      rocks2_4: 6462924504896119951
+      rocks2_40: -3829257544191348482
+      rocks2_41: -408271563035278074
+      rocks2_42: 3767599752144586515
+      rocks2_43: 4959840116900320250
+      rocks2_44: 3401239102837596743
+      rocks2_45: -1790310332260984819
+      rocks2_46: 5057245572635979722
+      rocks2_47: -5727951886915179192
+      rocks2_48: -4417949955646990297
+      rocks2_49: 1977052170342448971
+      rocks2_5: -3232881874979951454
+      rocks2_50: -5721815798949857387
+      rocks2_51: 5041325825217427570
+      rocks2_52: 925335615859248100
+      rocks2_53: 7630577510775869468
+      rocks2_54: -834317740056330509
+      rocks2_55: -8431410887852978239
+      rocks2_56: 4537304177508736458
+      rocks2_57: 3635978618980098579
+      rocks2_58: 7956985387788912025
+      rocks2_59: -3905918936088345545
+      rocks2_6: 472330752190525580
+      rocks2_60: 7705545769047890000
+      rocks2_61: -1335762386182148938
+      rocks2_62: -4468493459632433465
+      rocks2_63: -2982479169499479668
+      rocks2_64: 3534458353346678052
+      rocks2_65: -1470912108954823225
+      rocks2_66: 448467180141637982
+      rocks2_67: 3803392899548757538
+      rocks2_68: -4254886135582560416
+      rocks2_69: 2128236556318621025
+      rocks2_7: 6900346732598261710
+      rocks2_70: 7147701591587933285
+      rocks2_71: -6138358128391380882
+      rocks2_72: 1733036166091856066
+      rocks2_73: -5985569177286875117
+      rocks2_74: 3199774817561401718
+      rocks2_75: 8930383217322981270
+      rocks2_76: -2601729494597344011
+      rocks2_77: -3635768820667662088
+      rocks2_78: 2172045173402253490
+      rocks2_79: -2603369448440597287
+      rocks2_8: 8346293590516800072
+      rocks2_80: -813328712463065114
+      rocks2_81: -7372412343475698429
+      rocks2_82: -3258775261261971491
+      rocks2_83: 5667588419172896674
+      rocks2_84: -8839845755858105236
+      rocks2_85: 5390194310249784095
+      rocks2_86: 1763374249921527971
+      rocks2_87: 7917684572432212272
+      rocks2_88: 2451897734369992723
+      rocks2_89: -425822354185001772
+      rocks2_9: 6620395350305859518
+      rocks2_90: -4418840954909619844
+      rocks2_91: 8947304716554248940
+      rocks2_92: -8426429206276676277
+      rocks2_93: -6044722628347465710
+      rocks2_94: 6160031012113388386
+      rocks2_95: 5913603597974548099
+      rocks2_96: 6152667630616376549
+      rocks2_97: 2423545989577136502
+      rocks2_98: -2551711631535202162
+      rocks2_99: -1596399407883995651
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

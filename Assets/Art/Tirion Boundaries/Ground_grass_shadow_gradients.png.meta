@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: 54935b382f9226d49be310a366948fdf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5950077825830590689
+    second: Ground_grass_shadow_gradients_0
+  - first:
+      213: -4413195221595820226
+    second: Ground_grass_shadow_gradients_1
+  - first:
+      213: 6191505241494165983
+    second: Ground_grass_shadow_gradients_2
+  - first:
+      213: -7600277296275048393
+    second: Ground_grass_shadow_gradients_3
+  - first:
+      213: 7970151673538997713
+    second: Ground_grass_shadow_gradients_4
+  - first:
+      213: -8116872340009886912
+    second: Ground_grass_shadow_gradients_5
+  - first:
+      213: -1645257768613405973
+    second: Ground_grass_shadow_gradients_6
+  - first:
+      213: -8839619201654517997
+    second: Ground_grass_shadow_gradients_7
+  - first:
+      213: 6367855398325634638
+    second: Ground_grass_shadow_gradients_8
+  - first:
+      213: -3987373529180206710
+    second: Ground_grass_shadow_gradients_9
+  - first:
+      213: -5374933617243837213
+    second: Ground_grass_shadow_gradients_10
+  - first:
+      213: -7930043866989111512
+    second: Ground_grass_shadow_gradients_11
+  - first:
+      213: -3582059650046805668
+    second: Ground_grass_shadow_gradients_12
+  - first:
+      213: -5179811451796601040
+    second: Ground_grass_shadow_gradients_13
+  - first:
+      213: -5982209333440726045
+    second: Ground_grass_shadow_gradients_14
+  - first:
+      213: -4053565779579686536
+    second: Ground_grass_shadow_gradients_15
+  - first:
+      213: 485659185838729637
+    second: Ground_grass_shadow_gradients_16
+  - first:
+      213: -4072500456127925423
+    second: Ground_grass_shadow_gradients_17
+  - first:
+      213: -1971549361587493930
+    second: Ground_grass_shadow_gradients_18
+  - first:
+      213: 7008680932739558116
+    second: Ground_grass_shadow_gradients_19
+  - first:
+      213: 330027876717721032
+    second: Ground_grass_shadow_gradients_20
+  - first:
+      213: -7967746255228496314
+    second: Ground_grass_shadow_gradients_21
+  - first:
+      213: 1623052134718180954
+    second: Ground_grass_shadow_gradients_22
+  - first:
+      213: 6202905832862604607
+    second: Ground_grass_shadow_gradients_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 689
+        width: 145
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e89f8af14ce29250800000000000000
+      internalID: 5950077825830590689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 0
+        width: 146
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f645cf35e21c2c0800000000000000
+      internalID: -4413195221595820226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_2
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 695
+        width: 98
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd99a309635ace550800000000000000
+      internalID: 6191505241494165983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_3
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 0
+        width: 98
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7383f092114668690800000000000000
+      internalID: -7600277296275048393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_4
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 683
+        width: 98
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dde64b28baab9e60800000000000000
+      internalID: 7970151673538997713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_5
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 0
+        width: 97
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b548e9c931b5f80800000000000000
+      internalID: -8116872340009886912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_6
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 617
+        width: 140
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea98d1c6ceda29e0800000000000000
+      internalID: -1645257768613405973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_7
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 503
+        width: 98
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f09af9b2d535580800000000000000
+      internalID: -8839619201654517997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_8
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 608
+        width: 98
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46c0461fba2f5850800000000000000
+      internalID: 6367855398325634638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 497
+        width: 145
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a890b66b6e00aa8c0800000000000000
+      internalID: -3987373529180206710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_10
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 491
+        width: 98
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec20ec4a566865b0800000000000000
+      internalID: -5374933617243837213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_11
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 431
+        width: 140
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82759de3e13d2f190800000000000000
+      internalID: -7930043866989111512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_12
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 311
+        width: 98
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5933b21ab7f94ec0800000000000000
+      internalID: -3582059650046805668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_13
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 416
+        width: 98
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037c92cadec9d18b0800000000000000
+      internalID: -5179811451796601040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 305
+        width: 145
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb3d3c6e4ceafca0800000000000000
+      internalID: -5982209333440726045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_15
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 299
+        width: 98
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87139727667deb7c0800000000000000
+      internalID: -4053565779579686536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_16
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 233
+        width: 140
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a9a2d5d4786db600800000000000000
+      internalID: 485659185838729637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_17
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 119
+        width: 98
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153f0e489629b77c0800000000000000
+      internalID: -4072500456127925423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_18
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 224
+        width: 98
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3ed652d46a3a4e0800000000000000
+      internalID: -1971549361587493930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 113
+        width: 145
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eaaefbbc26d34160800000000000000
+      internalID: 7008680932739558116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_20
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 107
+        width: 98
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c57cb5fa9e749400800000000000000
+      internalID: 330027876717721032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_21
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 47
+        width: 140
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64618aceef0ec6190800000000000000
+      internalID: -7967746255228496314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_22
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 0
+        width: 98
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e01d5315d368610800000000000000
+      internalID: 1623052134718180954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_grass_shadow_gradients_23
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 32
+        width: 98
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d59f69df5251650800000000000000
+      internalID: 6202905832862604607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ground_grass_shadow_gradients_0: 5950077825830590689
+      Ground_grass_shadow_gradients_1: -4413195221595820226
+      Ground_grass_shadow_gradients_10: -5374933617243837213
+      Ground_grass_shadow_gradients_11: -7930043866989111512
+      Ground_grass_shadow_gradients_12: -3582059650046805668
+      Ground_grass_shadow_gradients_13: -5179811451796601040
+      Ground_grass_shadow_gradients_14: -5982209333440726045
+      Ground_grass_shadow_gradients_15: -4053565779579686536
+      Ground_grass_shadow_gradients_16: 485659185838729637
+      Ground_grass_shadow_gradients_17: -4072500456127925423
+      Ground_grass_shadow_gradients_18: -1971549361587493930
+      Ground_grass_shadow_gradients_19: 7008680932739558116
+      Ground_grass_shadow_gradients_2: 6191505241494165983
+      Ground_grass_shadow_gradients_20: 330027876717721032
+      Ground_grass_shadow_gradients_21: -7967746255228496314
+      Ground_grass_shadow_gradients_22: 1623052134718180954
+      Ground_grass_shadow_gradients_23: 6202905832862604607
+      Ground_grass_shadow_gradients_3: -7600277296275048393
+      Ground_grass_shadow_gradients_4: 7970151673538997713
+      Ground_grass_shadow_gradients_5: -8116872340009886912
+      Ground_grass_shadow_gradients_6: -1645257768613405973
+      Ground_grass_shadow_gradients_7: -8839619201654517997
+      Ground_grass_shadow_gradients_8: 6367855398325634638
+      Ground_grass_shadow_gradients_9: -3987373529180206710
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
