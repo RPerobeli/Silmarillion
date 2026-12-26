@@ -1,0 +1,2589 @@
+fileFormatVersion: 2
+guid: b9702ed58c448cf4fabb9a80174d6ac1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7156850111119171216
+    second: Water_coasts2_0
+  - first:
+      213: 1333640676835498256
+    second: Water_coasts2_1
+  - first:
+      213: 3128156495771585603
+    second: Water_coasts2_2
+  - first:
+      213: -815347185197577776
+    second: Water_coasts2_3
+  - first:
+      213: 6094153857934054969
+    second: Water_coasts2_4
+  - first:
+      213: 7882489315985385584
+    second: Water_coasts2_5
+  - first:
+      213: 6787949553480646212
+    second: Water_coasts2_6
+  - first:
+      213: -6048068592724703937
+    second: Water_coasts2_7
+  - first:
+      213: 3710072292963485101
+    second: Water_coasts2_8
+  - first:
+      213: 3228189730325164904
+    second: Water_coasts2_9
+  - first:
+      213: 4817390702987370986
+    second: Water_coasts2_10
+  - first:
+      213: -6712231269191652213
+    second: Water_coasts2_11
+  - first:
+      213: 7689364675137494502
+    second: Water_coasts2_12
+  - first:
+      213: -963409683844387137
+    second: Water_coasts2_13
+  - first:
+      213: -4040551524504408198
+    second: Water_coasts2_14
+  - first:
+      213: 3822962670924433490
+    second: Water_coasts2_15
+  - first:
+      213: 3258348957480058988
+    second: Water_coasts2_16
+  - first:
+      213: 1996871068656539501
+    second: Water_coasts2_17
+  - first:
+      213: -1207894102064010542
+    second: Water_coasts2_18
+  - first:
+      213: -8107946495714527920
+    second: Water_coasts2_19
+  - first:
+      213: -7750585065290033943
+    second: Water_coasts2_20
+  - first:
+      213: 6119333671979117427
+    second: Water_coasts2_21
+  - first:
+      213: 6899590993638711543
+    second: Water_coasts2_22
+  - first:
+      213: -5066989110816331911
+    second: Water_coasts2_23
+  - first:
+      213: -5357552461438346061
+    second: Water_coasts2_24
+  - first:
+      213: -2921378465949362863
+    second: Water_coasts2_25
+  - first:
+      213: -2214859029634745738
+    second: Water_coasts2_26
+  - first:
+      213: -3901752533149900902
+    second: Water_coasts2_27
+  - first:
+      213: 6428145670464268070
+    second: Water_coasts2_28
+  - first:
+      213: 4903680605764370582
+    second: Water_coasts2_29
+  - first:
+      213: -6086094990144323020
+    second: Water_coasts2_30
+  - first:
+      213: -3747194351716263617
+    second: Water_coasts2_31
+  - first:
+      213: 4923763675096976375
+    second: Water_coasts2_32
+  - first:
+      213: 508855224773848203
+    second: Water_coasts2_33
+  - first:
+      213: -7372716498088290613
+    second: Water_coasts2_34
+  - first:
+      213: 1940357491545974824
+    second: Water_coasts2_35
+  - first:
+      213: 3025589452236382458
+    second: Water_coasts2_36
+  - first:
+      213: -8314173266820227136
+    second: Water_coasts2_37
+  - first:
+      213: 8393481824577084001
+    second: Water_coasts2_38
+  - first:
+      213: 179609743794026752
+    second: Water_coasts2_39
+  - first:
+      213: 8350260350612952910
+    second: Water_coasts2_40
+  - first:
+      213: -7270318836091751617
+    second: Water_coasts2_41
+  - first:
+      213: 7093943846883193538
+    second: Water_coasts2_42
+  - first:
+      213: -432962001143322849
+    second: Water_coasts2_43
+  - first:
+      213: 6721421652178691726
+    second: Water_coasts2_44
+  - first:
+      213: 3710463872036874779
+    second: Water_coasts2_45
+  - first:
+      213: 2516040271623359867
+    second: Water_coasts2_46
+  - first:
+      213: 2248910583843912521
+    second: Water_coasts2_47
+  - first:
+      213: -4853796339172842450
+    second: Water_coasts2_48
+  - first:
+      213: -6100298909912447995
+    second: Water_coasts2_49
+  - first:
+      213: -4934404897796201561
+    second: Water_coasts2_50
+  - first:
+      213: 2742802825926771750
+    second: Water_coasts2_51
+  - first:
+      213: -9038710412317890542
+    second: Water_coasts2_52
+  - first:
+      213: 5351047966713204424
+    second: Water_coasts2_53
+  - first:
+      213: 8545993492469863065
+    second: Water_coasts2_54
+  - first:
+      213: -762184673008640494
+    second: Water_coasts2_55
+  - first:
+      213: -5258723518263190607
+    second: Water_coasts2_56
+  - first:
+      213: -2939966043026852153
+    second: Water_coasts2_57
+  - first:
+      213: 1427656660187046400
+    second: Water_coasts2_58
+  - first:
+      213: -1696547153104359662
+    second: Water_coasts2_59
+  - first:
+      213: 8547989935661189818
+    second: Water_coasts2_60
+  - first:
+      213: 4514479446245133452
+    second: Water_coasts2_61
+  - first:
+      213: -3367388088490196014
+    second: Water_coasts2_62
+  - first:
+      213: -1186593655149970088
+    second: Water_coasts2_63
+  - first:
+      213: -7506921163922462478
+    second: Water_coasts2_64
+  - first:
+      213: -551329408647342385
+    second: Water_coasts2_65
+  - first:
+      213: 5081501252613712102
+    second: Water_coasts2_66
+  - first:
+      213: 2721278734380131538
+    second: Water_coasts2_67
+  - first:
+      213: -588533372949817939
+    second: Water_coasts2_68
+  - first:
+      213: -9215123422297524346
+    second: Water_coasts2_69
+  - first:
+      213: -7850771084261725158
+    second: Water_coasts2_70
+  - first:
+      213: -8884988161914365647
+    second: Water_coasts2_71
+  - first:
+      213: -8045183865918772642
+    second: Water_coasts2_72
+  - first:
+      213: -3890291308103582297
+    second: Water_coasts2_73
+  - first:
+      213: 4666324378600177924
+    second: Water_coasts2_74
+  - first:
+      213: -4255190636965738123
+    second: Water_coasts2_75
+  - first:
+      213: 7154610573842484589
+    second: Water_coasts2_76
+  - first:
+      213: -3981198649349014754
+    second: Water_coasts2_77
+  - first:
+      213: 1039039673593910426
+    second: Water_coasts2_78
+  - first:
+      213: -7205224168844013125
+    second: Water_coasts2_79
+  - first:
+      213: -8411906963796760904
+    second: Water_coasts2_80
+  - first:
+      213: -133418359192955951
+    second: Water_coasts2_81
+  - first:
+      213: 1175244137573436807
+    second: Water_coasts2_82
+  - first:
+      213: -9103229191167900168
+    second: Water_coasts2_83
+  - first:
+      213: 2234768070663428669
+    second: Water_coasts2_84
+  - first:
+      213: -1417489697751452021
+    second: Water_coasts2_85
+  - first:
+      213: 4479478341163417110
+    second: Water_coasts2_86
+  - first:
+      213: 8090901021005038000
+    second: Water_coasts2_87
+  - first:
+      213: -1768032864129146352
+    second: Water_coasts2_88
+  - first:
+      213: 640596053728379691
+    second: Water_coasts2_89
+  - first:
+      213: 8261478808923371654
+    second: Water_coasts2_90
+  - first:
+      213: -1940698947242151314
+    second: Water_coasts2_91
+  - first:
+      213: 1996915881477657025
+    second: Water_coasts2_92
+  - first:
+      213: -4750576911145618822
+    second: Water_coasts2_93
+  - first:
+      213: 5137471135205631915
+    second: Water_coasts2_94
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Water_coasts2_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 429
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e19f7e14d325360800000000000000
+      internalID: 7156850111119171216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 431
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0199ac0312b028210800000000000000
+      internalID: 1333640676835498256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_2
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 415
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ccb4c52c1796b20800000000000000
+      internalID: 3128156495771585603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_3
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 445
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d90fa11e0e4fa4f0800000000000000
+      internalID: -815347185197577776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_4
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 444
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9365cb445a8c29450800000000000000
+      internalID: 6094153857934054969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_5
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 447
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078ee19054a346d60800000000000000
+      internalID: 7882489315985385584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_6
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 462
+        width: 34
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e3c70a724a33e50800000000000000
+      internalID: 6787949553480646212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_7
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 447
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f358271b8a1f01ca0800000000000000
+      internalID: -6048068592724703937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_8
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 463
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da58b19f713dc7330800000000000000
+      internalID: 3710072292963485101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_9
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 447
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863789fb475dccc20800000000000000
+      internalID: 3228189730325164904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 462
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1e4db125fcad240800000000000000
+      internalID: 4817390702987370986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_11
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 415
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8cef8d393d59d2a0800000000000000
+      internalID: -6712231269191652213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_12
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 415
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6edd10a9e6c16ba60800000000000000
+      internalID: 7689364675137494502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_13
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 415
+        width: 82
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbea8453ff741a2f0800000000000000
+      internalID: -963409683844387137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_14
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 415
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f6045dbc31de7c0800000000000000
+      internalID: -4040551524504408198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_15
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 415
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25887065b44ed0530800000000000000
+      internalID: 3822962670924433490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 347
+        width: 56
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c600dd40d1bf73d20800000000000000
+      internalID: 3258348957480058988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_17
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 351
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67178538af46bb10800000000000000
+      internalID: 1996871068656539501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_18
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 335
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da6f20c6b2bc3fe0800000000000000
+      internalID: -1207894102064010542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_19
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 363
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055ff01be99ca7f80800000000000000
+      internalID: -8107946495714527920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_20
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 363
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e490fd82f3607490800000000000000
+      internalID: -7750585065290033943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_21
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 367
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37be6649d8d3ce450800000000000000
+      internalID: 6119333671979117427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_22
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 381
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0e15ff37540cf50800000000000000
+      internalID: 6899590993638711543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_23
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 367
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9772501ff307ea9b0800000000000000
+      internalID: -5066989110816331911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_24
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 381
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc927efb6626a5b0800000000000000
+      internalID: -5357552461438346061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_25
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 367
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155dc9a63cd2577d0800000000000000
+      internalID: -2921378465949362863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_26
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 381
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67afd07827d3341e0800000000000000
+      internalID: -2214859029634745738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_27
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f9e145eb03ad9c0800000000000000
+      internalID: -3901752533149900902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627ec74fd6c553950800000000000000
+      internalID: 6428145670464268070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_29
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 335
+        width: 82
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690ce86b78f5d0440800000000000000
+      internalID: 4903680605764370582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_30
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432c92b1ad8d98ba0800000000000000
+      internalID: -6086094990144323020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_31
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f391a91379a4ffbc0800000000000000
+      internalID: -3747194351716263617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_32
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 268
+        width: 54
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb802ca9f8b45440800000000000000
+      internalID: 4923763675096976375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_33
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 271
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c2fb28121df0700800000000000000
+      internalID: 508855224773848203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_34
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 255
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc619c54869dea990800000000000000
+      internalID: -7372716498088290613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_35
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 284
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828addcabd88dea10800000000000000
+      internalID: 1940357491545974824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_36
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 283
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0e7b8939d0df920800000000000000
+      internalID: 3025589452236382458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_37
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 287
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf9126d67f1e9c80800000000000000
+      internalID: -8314173266820227136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_38
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 287
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a5d96bf33ab7470800000000000000
+      internalID: 8393481824577084001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_39
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 300
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009ba014c1a1e7200800000000000000
+      internalID: 179609743794026752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_40
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 287
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47505c1c8512e370800000000000000
+      internalID: 8350260350612952910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_41
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 255
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f337be2d983aa1b90800000000000000
+      internalID: -7270318836091751617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_42
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 255
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c27a0ae750c27260800000000000000
+      internalID: 7093943846883193538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_43
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 255
+        width: 82
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f172c989a5fcdf9f0800000000000000
+      internalID: -432962001143322849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_44
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 255
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86eabb8169474d50800000000000000
+      internalID: 6721421652178691726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_45
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 255
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1aada49b373e7330800000000000000
+      internalID: 3710463872036874779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_46
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 187
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d00b6eb45cae220800000000000000
+      internalID: 2516040271623359867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_47
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 191
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bf1a1c24cb53f10800000000000000
+      internalID: 2248910583843912521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_48
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 175
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24e28f22f9d3acb0800000000000000
+      internalID: -4853796339172842450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_49
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 205
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50447f25672675ba0800000000000000
+      internalID: -6100298909912447995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_50
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 202
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3e8e893e8758bb0800000000000000
+      internalID: -4934404897796201561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_51
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 207
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6248d4063a4601620800000000000000
+      internalID: 2742802825926771750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_52
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 221
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218ea26e4cc009280800000000000000
+      internalID: -9038710412317890542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_53
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 207
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce440056cdb24a40800000000000000
+      internalID: 5351047966713204424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_54
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 221
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99257738dc7799670800000000000000
+      internalID: 8545993492469863065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_55
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 207
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e9210041d2c65f0800000000000000
+      internalID: -762184673008640494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_56
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 221
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb1ee172d24507b0800000000000000
+      internalID: -5258723518263190607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_57
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 175
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c67ca1e5742337d0800000000000000
+      internalID: -2939966043026852153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_58
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 175
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0026bab1b2e00d310800000000000000
+      internalID: 1427656660187046400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_59
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 175
+        width: 82
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fa38a5a57a478e0800000000000000
+      internalID: -1696547153104359662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_60
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 175
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba03baae8f80a670800000000000000
+      internalID: 8547989935661189818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_61
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 175
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c4e3b3327a6ae30800000000000000
+      internalID: 4514479446245133452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_62
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 148
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d309acef52a441d0800000000000000
+      internalID: -3367388088490196014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_63
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 108
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85dbd048b5f588fe0800000000000000
+      internalID: -1186593655149970088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_64
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 111
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f82a8b89fe02d790800000000000000
+      internalID: -7506921163922462478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_65
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 95
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6595be2d84958f0800000000000000
+      internalID: -551329408647342385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_66
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 125
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e82ebf577e158640800000000000000
+      internalID: 5081501252613712102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_67
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 122
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d46d89479ce3c520800000000000000
+      internalID: 2721278734380131538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_68
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 127
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da51dd6f30c15d7f0800000000000000
+      internalID: -588533372949817939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_69
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 141
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687f29c321e4d1080800000000000000
+      internalID: -9215123422297524346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_70
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 142
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ceba54b457c0390800000000000000
+      internalID: -7850771084261725158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_71
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 141
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1391b87675e22b480800000000000000
+      internalID: -8884988161914365647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_72
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 127
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a253f26e3c95090800000000000000
+      internalID: -8045183865918772642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_73
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 127
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad32bbbaa8e20ac0800000000000000
+      internalID: -3890291308103582297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_74
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 95
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40185319c4d12c040800000000000000
+      internalID: 4666324378600177924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_75
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 95
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579c61029a682f4c0800000000000000
+      internalID: -4255190636965738123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_76
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 95
+        width: 82
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d822009684a4360800000000000000
+      internalID: 7154610573842484589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_77
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 95
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b7945fbe0ffb8c0800000000000000
+      internalID: -3981198649349014754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_78
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 95
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a945a1cf3196b6e00800000000000000
+      internalID: 1039039673593910426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_79
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 29
+        width: 51
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb15ef81bc6e10c90800000000000000
+      internalID: -7205224168844013125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_80
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 31
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b662434f27e24b80800000000000000
+      internalID: -8411906963796760904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_81
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 15
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3d9cd85b0062ef0800000000000000
+      internalID: -133418359192955951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_82
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 46
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78dcc60015e4f4010800000000000000
+      internalID: 1175244137573436807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_83
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 44
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f588771845daa180800000000000000
+      internalID: -9103229191167900168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_84
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 47
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a574f48bd730f10800000000000000
+      internalID: 2234768070663428669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_85
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 62
+        width: 34
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86bfbc41a0145ce0800000000000000
+      internalID: -1417489697751452021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_86
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 47
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ef91861dd4a2e30800000000000000
+      internalID: 4479478341163417110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_87
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 62
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1c9d57c97a84070800000000000000
+      internalID: 8090901021005038000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_88
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 47
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012ad5e3a7fa677e0800000000000000
+      internalID: -1768032864129146352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_89
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 62
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b234ff287bad3e800800000000000000
+      internalID: 640596053728379691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_90
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 15
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6887b4d943ba6a270800000000000000
+      internalID: 8261478808923371654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_91
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 15
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6238a9f6904115e0800000000000000
+      internalID: -1940698947242151314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_92
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 15
+        width: 82
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1dfc10a6876bb10800000000000000
+      internalID: 1996915881477657025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_93
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 15
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a723efc087f821eb0800000000000000
+      internalID: -4750576911145618822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_coasts2_94
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 15
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba721c927c6fb4740800000000000000
+      internalID: 5137471135205631915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Water_coasts2_0: 7156850111119171216
+      Water_coasts2_1: 1333640676835498256
+      Water_coasts2_10: 4817390702987370986
+      Water_coasts2_11: -6712231269191652213
+      Water_coasts2_12: 7689364675137494502
+      Water_coasts2_13: -963409683844387137
+      Water_coasts2_14: -4040551524504408198
+      Water_coasts2_15: 3822962670924433490
+      Water_coasts2_16: 3258348957480058988
+      Water_coasts2_17: 1996871068656539501
+      Water_coasts2_18: -1207894102064010542
+      Water_coasts2_19: -8107946495714527920
+      Water_coasts2_2: 3128156495771585603
+      Water_coasts2_20: -7750585065290033943
+      Water_coasts2_21: 6119333671979117427
+      Water_coasts2_22: 6899590993638711543
+      Water_coasts2_23: -5066989110816331911
+      Water_coasts2_24: -5357552461438346061
+      Water_coasts2_25: -2921378465949362863
+      Water_coasts2_26: -2214859029634745738
+      Water_coasts2_27: -3901752533149900902
+      Water_coasts2_28: 6428145670464268070
+      Water_coasts2_29: 4903680605764370582
+      Water_coasts2_3: -815347185197577776
+      Water_coasts2_30: -6086094990144323020
+      Water_coasts2_31: -3747194351716263617
+      Water_coasts2_32: 4923763675096976375
+      Water_coasts2_33: 508855224773848203
+      Water_coasts2_34: -7372716498088290613
+      Water_coasts2_35: 1940357491545974824
+      Water_coasts2_36: 3025589452236382458
+      Water_coasts2_37: -8314173266820227136
+      Water_coasts2_38: 8393481824577084001
+      Water_coasts2_39: 179609743794026752
+      Water_coasts2_4: 6094153857934054969
+      Water_coasts2_40: 8350260350612952910
+      Water_coasts2_41: -7270318836091751617
+      Water_coasts2_42: 7093943846883193538
+      Water_coasts2_43: -432962001143322849
+      Water_coasts2_44: 6721421652178691726
+      Water_coasts2_45: 3710463872036874779
+      Water_coasts2_46: 2516040271623359867
+      Water_coasts2_47: 2248910583843912521
+      Water_coasts2_48: -4853796339172842450
+      Water_coasts2_49: -6100298909912447995
+      Water_coasts2_5: 7882489315985385584
+      Water_coasts2_50: -4934404897796201561
+      Water_coasts2_51: 2742802825926771750
+      Water_coasts2_52: -9038710412317890542
+      Water_coasts2_53: 5351047966713204424
+      Water_coasts2_54: 8545993492469863065
+      Water_coasts2_55: -762184673008640494
+      Water_coasts2_56: -5258723518263190607
+      Water_coasts2_57: -2939966043026852153
+      Water_coasts2_58: 1427656660187046400
+      Water_coasts2_59: -1696547153104359662
+      Water_coasts2_6: 6787949553480646212
+      Water_coasts2_60: 8547989935661189818
+      Water_coasts2_61: 4514479446245133452
+      Water_coasts2_62: -3367388088490196014
+      Water_coasts2_63: -1186593655149970088
+      Water_coasts2_64: -7506921163922462478
+      Water_coasts2_65: -551329408647342385
+      Water_coasts2_66: 5081501252613712102
+      Water_coasts2_67: 2721278734380131538
+      Water_coasts2_68: -588533372949817939
+      Water_coasts2_69: -9215123422297524346
+      Water_coasts2_7: -6048068592724703937
+      Water_coasts2_70: -7850771084261725158
+      Water_coasts2_71: -8884988161914365647
+      Water_coasts2_72: -8045183865918772642
+      Water_coasts2_73: -3890291308103582297
+      Water_coasts2_74: 4666324378600177924
+      Water_coasts2_75: -4255190636965738123
+      Water_coasts2_76: 7154610573842484589
+      Water_coasts2_77: -3981198649349014754
+      Water_coasts2_78: 1039039673593910426
+      Water_coasts2_79: -7205224168844013125
+      Water_coasts2_8: 3710072292963485101
+      Water_coasts2_80: -8411906963796760904
+      Water_coasts2_81: -133418359192955951
+      Water_coasts2_82: 1175244137573436807
+      Water_coasts2_83: -9103229191167900168
+      Water_coasts2_84: 2234768070663428669
+      Water_coasts2_85: -1417489697751452021
+      Water_coasts2_86: 4479478341163417110
+      Water_coasts2_87: 8090901021005038000
+      Water_coasts2_88: -1768032864129146352
+      Water_coasts2_89: 640596053728379691
+      Water_coasts2_9: 3228189730325164904
+      Water_coasts2_90: 8261478808923371654
+      Water_coasts2_91: -1940698947242151314
+      Water_coasts2_92: 1996915881477657025
+      Water_coasts2_93: -4750576911145618822
+      Water_coasts2_94: 5137471135205631915
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1289 @@
+fileFormatVersion: 2
+guid: c30c732a5f6fe184da974a77ce5974c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4356635711418833321
+    second: greek1_0
+  - first:
+      213: 3554778974096172812
+    second: greek1_1
+  - first:
+      213: 5464855283515166304
+    second: greek1_2
+  - first:
+      213: 278767306666069071
+    second: greek1_3
+  - first:
+      213: -3209401313399938629
+    second: greek1_4
+  - first:
+      213: 1821977793995434352
+    second: greek1_5
+  - first:
+      213: 382411250467766795
+    second: greek1_6
+  - first:
+      213: 3064092141287372328
+    second: greek1_7
+  - first:
+      213: -897034526581030531
+    second: greek1_8
+  - first:
+      213: 6345701396651889755
+    second: greek1_9
+  - first:
+      213: 6061261850256934768
+    second: greek1_10
+  - first:
+      213: -6120397231039410307
+    second: greek1_11
+  - first:
+      213: -3761474615188727109
+    second: greek1_12
+  - first:
+      213: 8221318921510913420
+    second: greek1_13
+  - first:
+      213: -4357406819938496545
+    second: greek1_14
+  - first:
+      213: -7550892532149508929
+    second: greek1_15
+  - first:
+      213: 8144088046857511660
+    second: greek1_16
+  - first:
+      213: -2480686284120907233
+    second: greek1_17
+  - first:
+      213: -2398948850702350553
+    second: greek1_18
+  - first:
+      213: -258558365120216478
+    second: greek1_19
+  - first:
+      213: 4089484573252086454
+    second: greek1_20
+  - first:
+      213: -595036112852471551
+    second: greek1_21
+  - first:
+      213: 7532466716327078848
+    second: greek1_22
+  - first:
+      213: -555386167760740958
+    second: greek1_23
+  - first:
+      213: -6788447134207258136
+    second: greek1_24
+  - first:
+      213: 8013081217214807122
+    second: greek1_25
+  - first:
+      213: 1162862647348855768
+    second: greek1_26
+  - first:
+      213: -1462103735660445098
+    second: greek1_27
+  - first:
+      213: 7181302412625497901
+    second: greek1_28
+  - first:
+      213: 3743449063553349878
+    second: greek1_29
+  - first:
+      213: 1714788954448352589
+    second: greek1_30
+  - first:
+      213: 6376940537566934642
+    second: greek1_31
+  - first:
+      213: 7459591169200215693
+    second: greek1_32
+  - first:
+      213: 4205379373183060305
+    second: greek1_33
+  - first:
+      213: -2806135152643268049
+    second: greek1_34
+  - first:
+      213: 1421369676458776859
+    second: greek1_35
+  - first:
+      213: -441499205357372552
+    second: greek1_36
+  - first:
+      213: -521335860635801697
+    second: greek1_37
+  - first:
+      213: -5223293949435201769
+    second: greek1_38
+  - first:
+      213: 8780720911373635960
+    second: greek1_39
+  - first:
+      213: -6702578190861490690
+    second: greek1_40
+  - first:
+      213: 4795773454928151333
+    second: greek1_41
+  - first:
+      213: -7388379387495583099
+    second: greek1_42
+  - first:
+      213: -2997939820787139357
+    second: greek1_43
+  - first:
+      213: -4333690277876446175
+    second: greek1_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: greek1_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1742
+        width: 521
+        height: 545
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a996ead811e57c30800000000000000
+      internalID: 4356635711418833321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_1
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1742
+        width: 503
+        height: 545
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07a70694ac155130800000000000000
+      internalID: 3554778974096172812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_2
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 2018
+        width: 122
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e86d22de017db40800000000000000
+      internalID: 5464855283515166304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_3
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 2018
+        width: 146
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4cc2d073616ed300800000000000000
+      internalID: 278767306666069071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_4
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 2018
+        width: 176
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1ef15728ae573d0800000000000000
+      internalID: -3209401313399938629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_5
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 2018
+        width: 176
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0796fbf7627f84910800000000000000
+      internalID: 1821977793995434352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_6
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1730
+        width: 278
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b028e3691099e4500800000000000000
+      internalID: 382411250467766795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_7
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 1730
+        width: 278
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826ff787197d58a20800000000000000
+      internalID: 3064092141287372328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_8
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1730
+        width: 278
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7180ebc9d71d83f0800000000000000
+      internalID: -897034526581030531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_9
+      rect:
+        serializedVersion: 2
+        x: 2069
+        y: 1730
+        width: 182
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54d22e9cc5701850800000000000000
+      internalID: 6345701396651889755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_10
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1166
+        width: 488
+        height: 539
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0770133f98ded1450800000000000000
+      internalID: 6061261850256934768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_11
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 1172
+        width: 566
+        height: 539
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f8c97452bff0ba0800000000000000
+      internalID: -6120397231039410307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_12
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1442
+        width: 260
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbad60244ce8ccbc0800000000000000
+      internalID: -3761474615188727109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_13
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 1442
+        width: 278
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c850bdd200ef71270800000000000000
+      internalID: 8221318921510913420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_14
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1445
+        width: 278
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf83b375916783c0800000000000000
+      internalID: -4357406819938496545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_15
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 1442
+        width: 176
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb424149f37d53790800000000000000
+      internalID: -7550892532149508929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_16
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1163
+        width: 260
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2627cedec950170800000000000000
+      internalID: 8144088046857511660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_17
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 1154
+        width: 278
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f122ac3c7f4d29dd0800000000000000
+      internalID: -2480686284120907233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_18
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1154
+        width: 278
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7270e8ffab835bed0800000000000000
+      internalID: -2398948850702350553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_19
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 1154
+        width: 176
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262cd4d698a696cf0800000000000000
+      internalID: -258558365120216478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_20
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 866
+        width: 200
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba61276d84c0c830800000000000000
+      internalID: 4089484573252086454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_21
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 866
+        width: 194
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10136e8dec10eb7f0800000000000000
+      internalID: -595036112852471551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_22
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 599
+        width: 566
+        height: 530
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cbe02dd192b88860800000000000000
+      internalID: 7532466716327078848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_23
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 578
+        width: 566
+        height: 569
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad9475193fda48f0800000000000000
+      internalID: -555386167760740958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_24
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 866
+        width: 194
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1de055c479ac1a0800000000000000
+      internalID: -6788447134207258136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_25
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 866
+        width: 173
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c717479ee243f60800000000000000
+      internalID: 8013081217214807122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_26
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 581
+        width: 131
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d38cc9aa61532010800000000000000
+      internalID: 1162862647348855768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_27
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 581
+        width: 131
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6520033266095bbe0800000000000000
+      internalID: -1462103735660445098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_28
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 578
+        width: 173
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fc2310f7c19a360800000000000000
+      internalID: 7181302412625497901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_29
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 578
+        width: 170
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8bdd3f61763f330800000000000000
+      internalID: 3743449063553349878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_30
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 290
+        width: 194
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4558aef7772cc710800000000000000
+      internalID: 1714788954448352589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_31
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 293
+        width: 131
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2763777e1a17f7850800000000000000
+      internalID: 6376940537566934642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_32
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 293
+        width: 131
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86d1d155aac58760800000000000000
+      internalID: 7459591169200215693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_33
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 293
+        width: 128
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159c45442428c5a30800000000000000
+      internalID: 4205379373183060305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_34
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 299
+        width: 260
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2226fa32fa9e09d0800000000000000
+      internalID: -2806135152643268049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_35
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 290
+        width: 260
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1956d3a038b9b310800000000000000
+      internalID: 1421369676458776859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_36
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 290
+        width: 179
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b7e08dfca7fd9f0800000000000000
+      internalID: -441499205357372552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_37
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 290
+        width: 179
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9761220cc7d3c8f0800000000000000
+      internalID: -521335860635801697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_38
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 2
+        width: 194
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717b772c3d12387b0800000000000000
+      internalID: -5223293949435201769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_39
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 2
+        width: 194
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871154a85236bd970800000000000000
+      internalID: 8780720911373635960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_40
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 2
+        width: 194
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5ab6ea5a8abf2a0800000000000000
+      internalID: -6702578190861490690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_41
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 2
+        width: 176
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5238d345c820e8240800000000000000
+      internalID: 4795773454928151333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_42
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 2
+        width: 146
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582f186a714377990800000000000000
+      internalID: -7388379387495583099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_43
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 26
+        width: 263
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecfbf3ed9d2566d0800000000000000
+      internalID: -2997939820787139357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greek1_44
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 26
+        width: 263
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c4c9437a3abd3c0800000000000000
+      internalID: -4333690277876446175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      greek1_0: 4356635711418833321
+      greek1_1: 3554778974096172812
+      greek1_10: 6061261850256934768
+      greek1_11: -6120397231039410307
+      greek1_12: -3761474615188727109
+      greek1_13: 8221318921510913420
+      greek1_14: -4357406819938496545
+      greek1_15: -7550892532149508929
+      greek1_16: 8144088046857511660
+      greek1_17: -2480686284120907233
+      greek1_18: -2398948850702350553
+      greek1_19: -258558365120216478
+      greek1_2: 5464855283515166304
+      greek1_20: 4089484573252086454
+      greek1_21: -595036112852471551
+      greek1_22: 7532466716327078848
+      greek1_23: -555386167760740958
+      greek1_24: -6788447134207258136
+      greek1_25: 8013081217214807122
+      greek1_26: 1162862647348855768
+      greek1_27: -1462103735660445098
+      greek1_28: 7181302412625497901
+      greek1_29: 3743449063553349878
+      greek1_3: 278767306666069071
+      greek1_30: 1714788954448352589
+      greek1_31: 6376940537566934642
+      greek1_32: 7459591169200215693
+      greek1_33: 4205379373183060305
+      greek1_34: -2806135152643268049
+      greek1_35: 1421369676458776859
+      greek1_36: -441499205357372552
+      greek1_37: -521335860635801697
+      greek1_38: -5223293949435201769
+      greek1_39: 8780720911373635960
+      greek1_4: -3209401313399938629
+      greek1_40: -6702578190861490690
+      greek1_41: 4795773454928151333
+      greek1_42: -7388379387495583099
+      greek1_43: -2997939820787139357
+      greek1_44: -4333690277876446175
+      greek1_5: 1821977793995434352
+      greek1_6: 382411250467766795
+      greek1_7: 3064092141287372328
+      greek1_8: -897034526581030531
+      greek1_9: 6345701396651889755
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

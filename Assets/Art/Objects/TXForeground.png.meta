@@ -1,9 +1,66 @@
 fileFormatVersion: 2
 guid: f24e654073d58b34bb1d750ec256dc23
 TextureImporter:
-  internalIDToNameTable: []
+  internalIDToNameTable:
+  - first:
+      213: -7500925302523276283
+    second: TXForeground_0
+  - first:
+      213: -332910068222387090
+    second: TXForeground_1
+  - first:
+      213: 3995280381583709657
+    second: TXForeground_2
+  - first:
+      213: 3763306915325590780
+    second: TXForeground_3
+  - first:
+      213: 3769453221130164540
+    second: TXForeground_4
+  - first:
+      213: -2474488120814870967
+    second: TXForeground_5
+  - first:
+      213: -8746581560494403656
+    second: TXForeground_6
+  - first:
+      213: -1890975160048938821
+    second: TXForeground_7
+  - first:
+      213: -3469602125369667421
+    second: TXForeground_8
+  - first:
+      213: -6708711110552982346
+    second: TXForeground_9
+  - first:
+      213: -1790620179520033956
+    second: TXForeground_10
+  - first:
+      213: -8316176591031174678
+    second: TXForeground_11
+  - first:
+      213: 8535496675790696537
+    second: TXForeground_12
+  - first:
+      213: 2365612511905843917
+    second: TXForeground_13
+  - first:
+      213: -4934313533764907272
+    second: TXForeground_14
+  - first:
+      213: 5373915423601163762
+    second: TXForeground_15
+  - first:
+      213: 7636915731497179748
+    second: TXForeground_16
+  - first:
+      213: -7773793958539074087
+    second: TXForeground_17
+  - first:
+      213: 5809687072145919119
+    second: TXForeground_18
   externalObjects: {}
-  serializedVersion: 12
+  serializedVersion: 13
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -48,12 +105,14 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 32
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
-  spriteGenerateFallbackPhysicsShape: 1
+  spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
@@ -67,7 +126,7 @@ TextureImporter:
   swizzle: 50462976
   cookieLightType: 0
   platformSettings:
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -80,34 +139,8 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
-    buildTarget: Server
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -126,19 +159,20 @@ TextureImporter:
       name: TXForeground_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 736
-        width: 32
-        height: 32
+        x: 2
+        y: 703
+        width: 28
+        height: 65
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 9fb410ab6f4eb98438aa5ba1274a956e
-      internalID: -1470732970
+      spriteID: 5045c50dd2c57e790800000000000000
+      internalID: -7500925302523276283
       vertices: []
       indices: 
       edges: []
@@ -147,19 +181,20 @@ TextureImporter:
       name: TXForeground_1
       rect:
         serializedVersion: 2
-        x: 96
-        y: 736
-        width: 32
-        height: 32
+        x: 47
+        y: 719
+        width: 50
+        height: 49
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 1dc1a86ff836dc34093a9c9df01ef607
-      internalID: 1367348413
+      spriteID: e6c14798e04416bf0800000000000000
+      internalID: -332910068222387090
       vertices: []
       indices: 
       edges: []
@@ -168,19 +203,20 @@ TextureImporter:
       name: TXForeground_2
       rect:
         serializedVersion: 2
-        x: 128
-        y: 736
-        width: 32
-        height: 32
+        x: 159
+        y: 722
+        width: 66
+        height: 43
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 39286d3de9a384d46b0e8570e3e9a464
-      internalID: -2124133191
+      spriteID: 9d55262d656127730800000000000000
+      internalID: 3995280381583709657
       vertices: []
       indices: 
       edges: []
@@ -189,19 +225,20 @@ TextureImporter:
       name: TXForeground_3
       rect:
         serializedVersion: 2
-        x: 160
-        y: 736
-        width: 32
-        height: 32
+        x: 252
+        y: 687
+        width: 29
+        height: 63
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 81e99e3f0a3bcaa45825bdfd1198f4a5
-      internalID: -821259640
+      spriteID: cfcb0cc53b3f93430800000000000000
+      internalID: 3763306915325590780
       vertices: []
       indices: 
       edges: []
@@ -210,19 +247,20 @@ TextureImporter:
       name: TXForeground_4
       rect:
         serializedVersion: 2
-        x: 0
-        y: 704
-        width: 32
-        height: 32
+        x: 295
+        y: 687
+        width: 29
+        height: 63
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 9001de3131de5a84c92793a3fb05c19b
-      internalID: -1567364299
+      spriteID: c395ae2bbb9cf4430800000000000000
+      internalID: 3769453221130164540
       vertices: []
       indices: 
       edges: []
@@ -231,19 +269,20 @@ TextureImporter:
       name: TXForeground_5
       rect:
         serializedVersion: 2
-        x: 96
-        y: 704
-        width: 32
-        height: 32
+        x: 393
+        y: 585
+        width: 178
+        height: 183
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: cca35b26c5662b749b42d90ec567da29
-      internalID: -261141319
+      spriteID: 94ed7ed1a2ad8add0800000000000000
+      internalID: -2474488120814870967
       vertices: []
       indices: 
       edges: []
@@ -252,19 +291,20 @@ TextureImporter:
       name: TXForeground_6
       rect:
         serializedVersion: 2
-        x: 128
-        y: 704
-        width: 32
-        height: 32
+        x: 625
+        y: 628
+        width: 143
+        height: 122
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: ff79be4726b72db4cb0f08ec32b44dff
-      internalID: 893155534
+      spriteID: 8bfcfbf7966ed9680800000000000000
+      internalID: -8746581560494403656
       vertices: []
       indices: 
       edges: []
@@ -273,19 +313,20 @@ TextureImporter:
       name: TXForeground_7
       rect:
         serializedVersion: 2
-        x: 160
-        y: 704
-        width: 32
-        height: 32
+        x: 63
+        y: 655
+        width: 28
+        height: 54
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: abd78c39799af014396788a0435f1594
-      internalID: 980885566
+      spriteID: bb0123a5c18e1c5e0800000000000000
+      internalID: -1890975160048938821
       vertices: []
       indices: 
       edges: []
@@ -295,18 +336,19 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 672
-        width: 32
-        height: 32
+        y: 543
+        width: 49
+        height: 97
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: e21c9f38fbd87a34b8ec98ac4f9c8e35
-      internalID: -198807118
+      spriteID: 3a0966def3f79dfc0800000000000000
+      internalID: -3469602125369667421
       vertices: []
       indices: 
       edges: []
@@ -315,19 +357,20 @@ TextureImporter:
       name: TXForeground_9
       rect:
         serializedVersion: 2
-        x: 64
-        y: 672
-        width: 32
-        height: 32
+        x: 61
+        y: 591
+        width: 44
+        height: 50
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 1f4cd260c6f1fcd4a9db8eb2c3524d10
-      internalID: -825400985
+      spriteID: 6bce5ca0aced5e2a0800000000000000
+      internalID: -6708711110552982346
       vertices: []
       indices: 
       edges: []
@@ -336,19 +379,20 @@ TextureImporter:
       name: TXForeground_10
       rect:
         serializedVersion: 2
-        x: 128
-        y: 672
-        width: 32
-        height: 32
+        x: 65
+        y: 527
+        width: 11
+        height: 50
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: ad48ecfe40de4a34ba8aa9abe1543ee7
-      internalID: -313247569
+      spriteID: c5bef001f607627e0800000000000000
+      internalID: -1790620179520033956
       vertices: []
       indices: 
       edges: []
@@ -357,19 +401,20 @@ TextureImporter:
       name: TXForeground_11
       rect:
         serializedVersion: 2
-        x: 160
-        y: 672
-        width: 32
-        height: 32
+        x: 93
+        y: 527
+        width: 11
+        height: 50
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: a7d4b75911ac93040b2d6c3dd45fa559
-      internalID: 378284614
+      spriteID: ae9fa229371079c80800000000000000
+      internalID: -8316176591031174678
       vertices: []
       indices: 
       edges: []
@@ -378,19 +423,20 @@ TextureImporter:
       name: TXForeground_12
       rect:
         serializedVersion: 2
-        x: 0
-        y: 640
-        width: 32
-        height: 32
+        x: 173
+        y: 434
+        width: 98
+        height: 137
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 95c920dad618b094f95041e75027bd0f
-      internalID: 1864765550
+      spriteID: 950380ee00d247670800000000000000
+      internalID: 8535496675790696537
       vertices: []
       indices: 
       edges: []
@@ -399,19 +445,20 @@ TextureImporter:
       name: TXForeground_13
       rect:
         serializedVersion: 2
-        x: 64
-        y: 640
-        width: 32
-        height: 32
+        x: 305
+        y: 434
+        width: 98
+        height: 137
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 1e98efed2778bd043973074a1b983ca5
-      internalID: -1250685263
+      spriteID: dca0e58cb0854d020800000000000000
+      internalID: 2365612511905843917
       vertices: []
       indices: 
       edges: []
@@ -420,19 +467,20 @@ TextureImporter:
       name: TXForeground_14
       rect:
         serializedVersion: 2
-        x: 128
-        y: 640
-        width: 32
-        height: 32
+        x: 0
+        y: 433
+        width: 24
+        height: 81
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 06ff8b9020026db44b2b37bfb5e14b86
-      internalID: 1434398765
+      spriteID: 8fe4a81fbfbc58bb0800000000000000
+      internalID: -4934313533764907272
       vertices: []
       indices: 
       edges: []
@@ -441,19 +489,20 @@ TextureImporter:
       name: TXForeground_15
       rect:
         serializedVersion: 2
-        x: 160
-        y: 640
-        width: 32
-        height: 32
+        x: 0
+        y: 287
+        width: 49
+        height: 147
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 968ef1ab0514f7e4183491560a2f8fbc
-      internalID: 1192213856
+      spriteID: 2fd7db40b9bf39a40800000000000000
+      internalID: 5373915423601163762
       vertices: []
       indices: 
       edges: []
@@ -462,19 +511,20 @@ TextureImporter:
       name: TXForeground_16
       rect:
         serializedVersion: 2
-        x: 0
-        y: 608
-        width: 32
-        height: 32
+        x: 69
+        y: 431
+        width: 28
+        height: 83
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 1bdf693778df4cc4784b7f161c62305e
-      internalID: 926303728
+      spriteID: 46a5b7b4566cbf960800000000000000
+      internalID: 7636915731497179748
       vertices: []
       indices: 
       edges: []
@@ -483,19 +533,20 @@ TextureImporter:
       name: TXForeground_17
       rect:
         serializedVersion: 2
-        x: 64
-        y: 608
-        width: 32
-        height: 32
+        x: 182
+        y: 242
+        width: 68
+        height: 140
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: e421200324baa2c4a98e90dddbfc227c
-      internalID: -509397733
+      spriteID: 9d56330059fed1490800000000000000
+      internalID: -7773793958539074087
       vertices: []
       indices: 
       edges: []
@@ -504,53 +555,57 @@ TextureImporter:
       name: TXForeground_18
       rect:
         serializedVersion: 2
-        x: 96
-        y: 608
-        width: 32
-        height: 32
+        x: 323
+        y: 242
+        width: 71
+        height: 140
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 0cd9abb13448a1f4ab728401ca374eb9
-      internalID: 1662814933
+      spriteID: f8ccf6f6c9720a050800000000000000
+      internalID: 5809687072145919119
       vertices: []
       indices: 
       edges: []
       weights: []
     outline: []
+    customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
     edges: []
     weights: []
     secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
     nameFileIdTable:
-      TXForeground_0: -1470732970
-      TXForeground_1: 1367348413
-      TXForeground_10: -313247569
-      TXForeground_11: 378284614
-      TXForeground_12: 1864765550
-      TXForeground_13: -1250685263
-      TXForeground_14: 1434398765
-      TXForeground_15: 1192213856
-      TXForeground_16: 926303728
-      TXForeground_17: -509397733
-      TXForeground_18: 1662814933
-      TXForeground_2: -2124133191
-      TXForeground_3: -821259640
-      TXForeground_4: -1567364299
-      TXForeground_5: -261141319
-      TXForeground_6: 893155534
-      TXForeground_7: 980885566
-      TXForeground_8: -198807118
-      TXForeground_9: -825400985
+      TXForeground_0: -7500925302523276283
+      TXForeground_1: -332910068222387090
+      TXForeground_10: -1790620179520033956
+      TXForeground_11: -8316176591031174678
+      TXForeground_12: 8535496675790696537
+      TXForeground_13: 2365612511905843917
+      TXForeground_14: -4934313533764907272
+      TXForeground_15: 5373915423601163762
+      TXForeground_16: 7636915731497179748
+      TXForeground_17: -7773793958539074087
+      TXForeground_18: 5809687072145919119
+      TXForeground_2: 3995280381583709657
+      TXForeground_3: 3763306915325590780
+      TXForeground_4: 3769453221130164540
+      TXForeground_5: -2474488120814870967
+      TXForeground_6: -8746581560494403656
+      TXForeground_7: -1890975160048938821
+      TXForeground_8: -3469602125369667421
+      TXForeground_9: -6708711110552982346
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

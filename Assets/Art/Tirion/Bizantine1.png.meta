@@ -1,0 +1,1861 @@
+fileFormatVersion: 2
+guid: d4f7ff38214f36649a716842502b10c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7745030031992427226
+    second: Bizantine1_0
+  - first:
+      213: 5152915583548805386
+    second: Bizantine1_1
+  - first:
+      213: 5479162589722173873
+    second: Bizantine1_2
+  - first:
+      213: -1773532645459446556
+    second: Bizantine1_3
+  - first:
+      213: -4972150254289715443
+    second: Bizantine1_4
+  - first:
+      213: -2321980552597949912
+    second: Bizantine1_5
+  - first:
+      213: -383545592099648236
+    second: Bizantine1_6
+  - first:
+      213: -4414842322575885703
+    second: Bizantine1_7
+  - first:
+      213: -2094737572339937975
+    second: Bizantine1_8
+  - first:
+      213: 9196088605766471052
+    second: Bizantine1_9
+  - first:
+      213: -8170171918453829571
+    second: Bizantine1_10
+  - first:
+      213: -9033075343520853523
+    second: Bizantine1_11
+  - first:
+      213: 3890709019769598090
+    second: Bizantine1_12
+  - first:
+      213: -5762003630510996795
+    second: Bizantine1_13
+  - first:
+      213: -8024815614291945291
+    second: Bizantine1_14
+  - first:
+      213: -4564741879223222959
+    second: Bizantine1_15
+  - first:
+      213: 6974056272461424709
+    second: Bizantine1_16
+  - first:
+      213: -3556619482248572888
+    second: Bizantine1_17
+  - first:
+      213: 1453183474571079215
+    second: Bizantine1_18
+  - first:
+      213: 5107440101128509964
+    second: Bizantine1_19
+  - first:
+      213: 7440818201298380320
+    second: Bizantine1_20
+  - first:
+      213: -7711811073723266447
+    second: Bizantine1_21
+  - first:
+      213: -2045253953188082519
+    second: Bizantine1_22
+  - first:
+      213: -1680669060355176592
+    second: Bizantine1_23
+  - first:
+      213: 2659251451120239807
+    second: Bizantine1_24
+  - first:
+      213: -3552836881969200342
+    second: Bizantine1_25
+  - first:
+      213: 4874809907277588900
+    second: Bizantine1_26
+  - first:
+      213: -8349118326408502342
+    second: Bizantine1_27
+  - first:
+      213: -5660906794722184846
+    second: Bizantine1_28
+  - first:
+      213: -3703537249745297149
+    second: Bizantine1_29
+  - first:
+      213: 8378308960736648818
+    second: Bizantine1_30
+  - first:
+      213: 8277003166199980834
+    second: Bizantine1_31
+  - first:
+      213: 5309225407344338820
+    second: Bizantine1_32
+  - first:
+      213: -5731891643885868857
+    second: Bizantine1_33
+  - first:
+      213: -7562617406803600340
+    second: Bizantine1_34
+  - first:
+      213: -5063060669113157793
+    second: Bizantine1_35
+  - first:
+      213: -5122873793730451866
+    second: Bizantine1_36
+  - first:
+      213: 2157556539523594638
+    second: Bizantine1_37
+  - first:
+      213: -201577900602497831
+    second: Bizantine1_38
+  - first:
+      213: 6971709488153939520
+    second: Bizantine1_39
+  - first:
+      213: -5205412847186430904
+    second: Bizantine1_40
+  - first:
+      213: 5919237740749075737
+    second: Bizantine1_41
+  - first:
+      213: 8076241562660455773
+    second: Bizantine1_42
+  - first:
+      213: 6628267773063094535
+    second: Bizantine1_43
+  - first:
+      213: -8879683501147620063
+    second: Bizantine1_44
+  - first:
+      213: 7374244917024855405
+    second: Bizantine1_45
+  - first:
+      213: -7916951324744044548
+    second: Bizantine1_46
+  - first:
+      213: -2841110440865638108
+    second: Bizantine1_47
+  - first:
+      213: 3715354213181871859
+    second: Bizantine1_48
+  - first:
+      213: 2673807716495745980
+    second: Bizantine1_49
+  - first:
+      213: -143147269140459938
+    second: Bizantine1_50
+  - first:
+      213: 6168487140448558553
+    second: Bizantine1_51
+  - first:
+      213: 1326349721427887864
+    second: Bizantine1_52
+  - first:
+      213: -1813690091702838332
+    second: Bizantine1_53
+  - first:
+      213: -1661460678877598171
+    second: Bizantine1_54
+  - first:
+      213: -6851100799695633862
+    second: Bizantine1_55
+  - first:
+      213: 6990478084016803405
+    second: Bizantine1_56
+  - first:
+      213: -7144179265961474935
+    second: Bizantine1_57
+  - first:
+      213: 2164394670590736612
+    second: Bizantine1_58
+  - first:
+      213: -4006417331495426229
+    second: Bizantine1_59
+  - first:
+      213: 782504181985874836
+    second: Bizantine1_60
+  - first:
+      213: 7911588023227211200
+    second: Bizantine1_61
+  - first:
+      213: -1625329980327287801
+    second: Bizantine1_62
+  - first:
+      213: 4872809176768967743
+    second: Bizantine1_63
+  - first:
+      213: -7721071511371625650
+    second: Bizantine1_64
+  - first:
+      213: -6929832208196480858
+    second: Bizantine1_65
+  - first:
+      213: 5475546155557007402
+    second: Bizantine1_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bizantine1_0
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 2006
+        width: 203
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62deb588830248490800000000000000
+      internalID: -7745030031992427226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_1
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 2018
+        width: 194
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0150030c65d28740800000000000000
+      internalID: 5152915583548805386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_2
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 2162
+        width: 146
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1eff27855e90c40800000000000000
+      internalID: 5479162589722173873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_3
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 2162
+        width: 137
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4b4dd94752367e0800000000000000
+      internalID: -1773532645459446556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_4
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 2162
+        width: 8
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f7133ffaf5ffab0800000000000000
+      internalID: -4972150254289715443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_5
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 2153
+        width: 278
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822b8036dfaa6cfd0800000000000000
+      internalID: -2321980552597949912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_6
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 2162
+        width: 8
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41dcbbbe05f5daaf0800000000000000
+      internalID: -383545592099648236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_7
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 2009
+        width: 1153
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97af0876c445bb2c0800000000000000
+      internalID: -4414842322575885703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_8
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1721
+        width: 203
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d830fb64ffde2e0800000000000000
+      internalID: -2094737572339937975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_9
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1436
+        width: 266
+        height: 584
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d4abd2dd11f9f70800000000000000
+      internalID: 9196088605766471052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_10
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1145
+        width: 866
+        height: 983
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3010b67de7bd9e80800000000000000
+      internalID: -8170171918453829571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_11
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 1727
+        width: 272
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1991895d114a280800000000000000
+      internalID: -9033075343520853523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_12
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1718
+        width: 134
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8076c75d339ef530800000000000000
+      internalID: 3890709019769598090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_13
+      rect:
+        serializedVersion: 2
+        x: 1877
+        y: 1724
+        width: 134
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c281e8f9304900b0800000000000000
+      internalID: -5762003630510996795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_14
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 1433
+        width: 146
+        height: 584
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8de1257b022a090800000000000000
+      internalID: -8024815614291945291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_15
+      rect:
+        serializedVersion: 2
+        x: 2165
+        y: 1433
+        width: 137
+        height: 581
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15dfc852277c6a0c0800000000000000
+      internalID: -4564741879223222959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_16
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1430
+        width: 266
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548e5abca33d8c060800000000000000
+      internalID: 6974056272461424709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_17
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 1583
+        width: 8
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8201757bc6954aec0800000000000000
+      internalID: -3556619482248572888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_18
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 1574
+        width: 278
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ee64bbbaeba2410800000000000000
+      internalID: 1453183474571079215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_19
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 1433
+        width: 146
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a995b26b541e640800000000000000
+      internalID: 5107440101128509964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_20
+      rect:
+        serializedVersion: 2
+        x: 1877
+        y: 1439
+        width: 134
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026a6ae1bb8134760800000000000000
+      internalID: 7440818201298380320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_21
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 284
+        width: 293
+        height: 1151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a0dc7ffa42af490800000000000000
+      internalID: -7711811073723266447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_22
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1433
+        width: 104
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acc2c4ad5ccd93e0800000000000000
+      internalID: -2045253953188082519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_23
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 1148
+        width: 272
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0774a88e4601da8e0800000000000000
+      internalID: -1680669060355176592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_24
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1151
+        width: 212
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4c6700b1f87e420800000000000000
+      internalID: 2659251451120239807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_25
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 860
+        width: 134
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23c159fda9c1bec0800000000000000
+      internalID: -3552836881969200342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_26
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 998
+        width: 143
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9e5d668cdc6a340800000000000000
+      internalID: 4874809907277588900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_27
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 857
+        width: 278
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3a7be1e19f12c80800000000000000
+      internalID: -8349118326408502342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_28
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 863
+        width: 284
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2713df1534b6071b0800000000000000
+      internalID: -5660906794722184846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_29
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 1145
+        width: 272
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30121885e746a9cc0800000000000000
+      internalID: -3703537249745297149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_30
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 866
+        width: 296
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e1e2f0c9bb54470800000000000000
+      internalID: 8378308960736648818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_31
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 860
+        width: 275
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2232226b682ddd270800000000000000
+      internalID: 8277003166199980834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_32
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 857
+        width: 194
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487ec35e0682ea940800000000000000
+      internalID: 5309225407344338820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_33
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1007
+        width: 8
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c827233bea3470b0800000000000000
+      internalID: -5731891643885868857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_34
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 863
+        width: 8
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c1947798f2c0790800000000000000
+      internalID: -7562617406803600340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_35
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 863
+        width: 272
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57324d85256cb9b0800000000000000
+      internalID: -5063060669113157793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_36
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 284
+        width: 284
+        height: 566
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666e98f3d65e7e8b0800000000000000
+      internalID: -5122873793730451866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_37
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 560
+        width: 248
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89ff11dd3e21fd10800000000000000
+      internalID: 2157556539523594638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_38
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 572
+        width: 140
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4e408a7f9d33df0800000000000000
+      internalID: -201577900602497831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_39
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 731
+        width: 8
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ec2ae77dc70c060800000000000000
+      internalID: 6971709488153939520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_40
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 572
+        width: 134
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844b23e4898a2c7b0800000000000000
+      internalID: -5205412847186430904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_41
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 0
+        width: 584
+        height: 853
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9153f6e1d5b552250800000000000000
+      internalID: 5919237740749075737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_42
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 569
+        width: 278
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d554f9659e2941070800000000000000
+      internalID: 8076241562660455773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_43
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 575
+        width: 275
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7016899eb665cfb50800000000000000
+      internalID: 6628267773063094535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_44
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 575
+        width: 278
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12df23cf6e605c480800000000000000
+      internalID: -8879683501147620063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_45
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 572
+        width: 92
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d651ffd7ea4965660800000000000000
+      internalID: 7374244917024855405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_46
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 572
+        width: 98
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cffa29847b6512290800000000000000
+      internalID: -7916951324744044548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_47
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 281
+        width: 563
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429dc8c5b195298d0800000000000000
+      internalID: -2841110440865638108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_48
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 560
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6d47bd8f69f8330800000000000000
+      internalID: 3715354213181871859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_49
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 560
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb36d63a3f54b1520800000000000000
+      internalID: 2673807716495745980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_50
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 560
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ec0503150730ef0800000000000000
+      internalID: -143147269140459938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_51
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 560
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd50084f5eda9550800000000000000
+      internalID: 6168487140448558553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_52
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 560
+        width: 83
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6c5a95b04286210800000000000000
+      internalID: 1326349721427887864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_53
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 560
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb186f887a74d6e0800000000000000
+      internalID: -1813690091702838332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_54
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 560
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ea83bb05e41f8e0800000000000000
+      internalID: -1661460678877598171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_55
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 560
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a324fb11f100ce0a0800000000000000
+      internalID: -6851100799695633862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_56
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 560
+        width: 83
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e89ffb7ca230160800000000000000
+      internalID: 6990478084016803405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_57
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 278
+        width: 578
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984c7a02fc6cadc90800000000000000
+      internalID: -7144179265961474935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_58
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 278
+        width: 92
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e83f464c79790e10800000000000000
+      internalID: 2164394670590736612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_59
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 278
+        width: 98
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b472f36f9a85668c0800000000000000
+      internalID: -4006417331495426229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_60
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 272
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493968a58630cda00800000000000000
+      internalID: 782504181985874836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_61
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 272
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd51b5c36b9bcd60800000000000000
+      internalID: 7911588023227211200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_62
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 269
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704acc78efaa179e0800000000000000
+      internalID: -1625329980327287801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_63
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 0
+        width: 269
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34f3970122bf9340800000000000000
+      internalID: 4872809176768967743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_64
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 275
+        width: 104
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b4e4f4e5e39d490800000000000000
+      internalID: -7721071511371625650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_65
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 0
+        width: 239
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0536d825a44df90800000000000000
+      internalID: -6929832208196480858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bizantine1_66
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 149
+        width: 140
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a203b31c73c0dfb40800000000000000
+      internalID: 5475546155557007402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bizantine1_0: -7745030031992427226
+      Bizantine1_1: 5152915583548805386
+      Bizantine1_10: -8170171918453829571
+      Bizantine1_11: -9033075343520853523
+      Bizantine1_12: 3890709019769598090
+      Bizantine1_13: -5762003630510996795
+      Bizantine1_14: -8024815614291945291
+      Bizantine1_15: -4564741879223222959
+      Bizantine1_16: 6974056272461424709
+      Bizantine1_17: -3556619482248572888
+      Bizantine1_18: 1453183474571079215
+      Bizantine1_19: 5107440101128509964
+      Bizantine1_2: 5479162589722173873
+      Bizantine1_20: 7440818201298380320
+      Bizantine1_21: -7711811073723266447
+      Bizantine1_22: -2045253953188082519
+      Bizantine1_23: -1680669060355176592
+      Bizantine1_24: 2659251451120239807
+      Bizantine1_25: -3552836881969200342
+      Bizantine1_26: 4874809907277588900
+      Bizantine1_27: -8349118326408502342
+      Bizantine1_28: -5660906794722184846
+      Bizantine1_29: -3703537249745297149
+      Bizantine1_3: -1773532645459446556
+      Bizantine1_30: 8378308960736648818
+      Bizantine1_31: 8277003166199980834
+      Bizantine1_32: 5309225407344338820
+      Bizantine1_33: -5731891643885868857
+      Bizantine1_34: -7562617406803600340
+      Bizantine1_35: -5063060669113157793
+      Bizantine1_36: -5122873793730451866
+      Bizantine1_37: 2157556539523594638
+      Bizantine1_38: -201577900602497831
+      Bizantine1_39: 6971709488153939520
+      Bizantine1_4: -4972150254289715443
+      Bizantine1_40: -5205412847186430904
+      Bizantine1_41: 5919237740749075737
+      Bizantine1_42: 8076241562660455773
+      Bizantine1_43: 6628267773063094535
+      Bizantine1_44: -8879683501147620063
+      Bizantine1_45: 7374244917024855405
+      Bizantine1_46: -7916951324744044548
+      Bizantine1_47: -2841110440865638108
+      Bizantine1_48: 3715354213181871859
+      Bizantine1_49: 2673807716495745980
+      Bizantine1_5: -2321980552597949912
+      Bizantine1_50: -143147269140459938
+      Bizantine1_51: 6168487140448558553
+      Bizantine1_52: 1326349721427887864
+      Bizantine1_53: -1813690091702838332
+      Bizantine1_54: -1661460678877598171
+      Bizantine1_55: -6851100799695633862
+      Bizantine1_56: 6990478084016803405
+      Bizantine1_57: -7144179265961474935
+      Bizantine1_58: 2164394670590736612
+      Bizantine1_59: -4006417331495426229
+      Bizantine1_6: -383545592099648236
+      Bizantine1_60: 782504181985874836
+      Bizantine1_61: 7911588023227211200
+      Bizantine1_62: -1625329980327287801
+      Bizantine1_63: 4872809176768967743
+      Bizantine1_64: -7721071511371625650
+      Bizantine1_65: -6929832208196480858
+      Bizantine1_66: 5475546155557007402
+      Bizantine1_7: -4414842322575885703
+      Bizantine1_8: -2094737572339937975
+      Bizantine1_9: 9196088605766471052
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
