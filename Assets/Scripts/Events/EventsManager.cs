@@ -4,27 +4,37 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
 public class EventsManager : MonoBehaviour
 {
     public GoTirionBoundaries GoTirionBoundaries;
     public EnterFeanorForge EnterFeanorForge;
-    private void Start()
+
+    private void OnEnable()
     {
-        if (GoTirionBoundaries is not null)
-        {
-            GoTirionBoundaries.OnTriggerLoadScene += () => LoadScene("ArredoresTirionLeste");
+        if (GoTirionBoundaries != null)
+            GoTirionBoundaries.OnTriggerLoadScene += HandleGoTirion;
 
-        }
-
-        if (EnterFeanorForge is not null)
-        {
-            EnterFeanorForge.OnTriggerLoadScene += () => LoadScene("FeanorForge");
-
-        }
+        if (EnterFeanorForge != null)
+            EnterFeanorForge.OnTriggerLoadScene += HandleEnterFeanorForge;
     }
 
-    private void LoadScene(string sceneTag)
+    private void OnDisable()
     {
-        SceneManager.LoadSceneAsync(sceneTag);
+        if (GoTirionBoundaries != null)
+            GoTirionBoundaries.OnTriggerLoadScene -= HandleGoTirion;
+
+        if (EnterFeanorForge != null)
+            EnterFeanorForge.OnTriggerLoadScene -= HandleEnterFeanorForge;
+    }
+
+    private void HandleGoTirion() => LoadScene("ArredoresTirionLeste");
+    private void HandleEnterFeanorForge() => LoadScene("Scenes/FeanorForge");
+
+    private void LoadScene(string sceneNameOrPath)
+    {
+        SceneManager.LoadSceneAsync(sceneNameOrPath);
     }
 }

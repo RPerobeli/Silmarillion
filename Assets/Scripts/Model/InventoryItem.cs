@@ -8,6 +8,7 @@ using UnityEngine.EventSystems;
 
 namespace Assets.Scripts.Model
 {
+    [Serializable]
     public class InventoryItem 
     {
         private InventoryItemController Controller;

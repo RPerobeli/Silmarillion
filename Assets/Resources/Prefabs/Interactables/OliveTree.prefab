@@ -10,6 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 2344839660664576336}
   - component: {fileID: 2454385599393501925}
+  - component: {fileID: 5327149336910675709}
+  - component: {fileID: 3481813391165378248}
   m_Layer: 6
   m_Name: OliveTree
   m_TagString: Untagged
@@ -92,3 +94,68 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!61 &5327149336910675709
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2710689626759698249}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.018882751, y: 0.5793915}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.4893617, y: -0.072289154}
+    oldSize: {x: 0.9791667, y: 1.7291666}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.6080322, y: 0.90878296}
+  m_EdgeRadius: 0
+--- !u!114 &3481813391165378248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2710689626759698249}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db876f24e317d5e4db0d66afeb6c9703, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TreeController
+  lootPrefab: {fileID: 4704457178107876503, guid: db38b7fd9a9e324449720e222e09b096, type: 3}
+  lootSpawnPoint: {fileID: 0}
+  minLootAmount: 1
+  maxLootAmount: 3
+  scatterRadius: 0.5
+  respawnTime: 30
+  interactionCollider: {fileID: 5327149336910675709}

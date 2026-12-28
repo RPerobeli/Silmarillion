@@ -8,7 +8,7 @@
  </tile>
  <tile id="123">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="0" y="0" width="48" height="48"/>
+   <object id="1" x="0" y="0" width="48" height="38.2949"/>
   </objectgroup>
  </tile>
  <tile id="204">
@@ -23,12 +23,12 @@
  </tile>
  <tile id="220">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="0" y="0" width="48" height="48"/>
+   <object id="1" x="0" y="0" width="48" height="38.6952"/>
   </objectgroup>
  </tile>
  <tile id="221">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="0" y="0" width="48" height="48"/>
+   <object id="1" x="0" y="0" width="48" height="36.8942"/>
   </objectgroup>
  </tile>
  <tile id="232">

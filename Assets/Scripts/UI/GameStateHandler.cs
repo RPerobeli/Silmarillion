@@ -22,6 +22,25 @@ public class GameStateHandler : MonoBehaviour
 
     [SerializeField] private FeanorController _player;
 
+    private void OnEnable()
+    {
+        FeanorController.OnInstanceChanged += HandleFeanorChanged;
+        SyncFeanor(FeanorController.Instance);
+    }
+    private void OnDisable()
+    {
+        FeanorController.OnInstanceChanged -= HandleFeanorChanged;
+    }
+
+    private void HandleFeanorChanged(FeanorController activeFeanor)
+    {
+        SyncFeanor(activeFeanor);
+    }
+
+    private void SyncFeanor(FeanorController candidate)
+    {
+        _player = candidate != null ? candidate : FeanorController.Instance;
+    }
     private void Start()
     {
         DialogManager.Instance.OnShowDialog += () =>
@@ -62,7 +81,11 @@ public class GameStateHandler : MonoBehaviour
         {
             case (EGameState.FreeRoam):
                 {
-                    _player.HandleUpdate();
+                    var target = _player != null ? _player : FeanorController.Instance;
+                    if (target == null)
+                        return;
+
+                    target.HandleUpdate();
                     break;
                 }
             case(EGameState.Dialog): 

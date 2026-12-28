@@ -1,22 +1,59 @@
 using Assets.Scripts.Helpers;
 using Assets.Scripts.Interfaces;
 using Assets.Scripts.Model;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class FeanorController : Assets.Scripts.Interfaces.CharacterController, IInteractable
 {
-    public static FeanorController Instance;
+    public static FeanorController Instance { get; private set; }
+    public static event Action<FeanorController> OnInstanceChanged;
+    public List<InventoryItem> Inventory;
+
+    //carrega o Feanor na cena de destino, se houver uma instancia lá, insere na mesma posição
+    private static Vector3 _pendingSpawnPosition;
+    private static bool _hasPendingSpawnPosition;
     public void Awake()
     {
-        if (Instance == null)
-            Instance = this;
-        else
+        if (Instance != null && Instance != this)
+        {
+            //salva a posição do Feanor da cena de destino para spawnar no mesmo local
+            _pendingSpawnPosition = transform.position;
+            _hasPendingSpawnPosition = true;
             Destroy(gameObject);
+            return;
+        }
 
-        DontDestroyOnLoad(gameObject); // Persistência entre cenas
+        Instance = this;
+        DontDestroyOnLoad(gameObject);
+
+        Animator = GetComponent<Animator>();
+        Inventory ??= new List<InventoryItem>();
+
+        OnInstanceChanged?.Invoke(this);
     }
+    private void OnDestroy()
+    {
+        if (Instance == this)
+        {
+            Instance = null;
+            OnInstanceChanged?.Invoke(null);
+        }
+    }
+
+    private void OnEnable()
+    {
+        SceneManager.sceneLoaded += HandleSceneLoaded;
+    }
+
+    private void OnDisable()
+    {
+        SceneManager.sceneLoaded -= HandleSceneLoaded;
+    }
+
 
     //gameplay variables
     private float _gold = 0f;
@@ -31,14 +68,6 @@ public class FeanorController : Assets.Scripts.Interfaces.CharacterController, I
     private Vector2 Entrada;
     private LayerMask BattleLayer;
 
-    public List<InventoryItem> Inventory;
-    // Start is called before the first frame update
-    public void Start()
-    {
-        Animator = GetComponent<Animator>();
-        Inventory = new List<InventoryItem>();
-        
-    }
 
     // Update is called once per frame
     public void HandleUpdate()
@@ -100,7 +129,33 @@ public class FeanorController : Assets.Scripts.Interfaces.CharacterController, I
     {
         this. Inventory.Add(item);
     }
-    
+
+
+    private void HandleSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        // Garante que apenas a instância viva/persistente aplique a posição pendente
+        if (Instance != this || !_hasPendingSpawnPosition)
+            return;
+
+        ApplySpawnPosition(_pendingSpawnPosition);
+        _hasPendingSpawnPosition = false;
+    }
+
+    private void ApplySpawnPosition(Vector3 targetPosition)
+    {
+        StopAllCoroutines();
+        IsMoving = false;
+
+        if (TryGetComponent<Rigidbody2D>(out var rb))
+        {
+            rb.linearVelocity = Vector2.zero;
+            rb.position = targetPosition;
+        }
+
+        transform.position = targetPosition;
+        Position = targetPosition;
+    }
+
 
 
 }

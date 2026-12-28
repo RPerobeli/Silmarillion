@@ -13,12 +13,12 @@
  </tile>
  <tile id="42">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="0" y="0" width="48" height="48"/>
+   <object id="1" x="0" y="0" width="48" height="40.9964"/>
   </objectgroup>
  </tile>
  <tile id="43">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="0" y="0" width="48" height="48"/>
+   <object id="1" x="0" y="0" width="48" height="38.6952"/>
   </objectgroup>
  </tile>
  <tile id="197">
@@ -69,22 +69,22 @@
  </tile>
  <tile id="218">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="0" y="0" width="48" height="48"/>
+   <object id="1" x="0" y="0" width="48" height="38.8953"/>
   </objectgroup>
  </tile>
  <tile id="219">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="0" y="0" width="48" height="48"/>
+   <object id="1" x="0" y="0" width="48" height="38.0948"/>
   </objectgroup>
  </tile>
  <tile id="224">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="0" y="0" width="48" height="48"/>
+   <object id="1" x="0" y="0" width="48" height="34.493"/>
   </objectgroup>
  </tile>
  <tile id="225">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="0" y="0" width="48" height="48"/>
+   <object id="1" x="0" y="0" width="48" height="34.9932"/>
   </objectgroup>
  </tile>
 </tileset>

@@ -540,7 +540,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   GoTirionBoundaries: {fileID: 1071806696}
-  EnterFeanorForge: {fileID: 0}
+  EnterFeanorForge: {fileID: 1172853859}
 --- !u!224 &209228606 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 842653873301126555, guid: 3839953ce450c2146b2557f7381e04ba, type: 3}
@@ -2878,7 +2878,7 @@ Transform:
   m_GameObject: {fileID: 1071806692}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.74, y: -0.17, z: -0.018470604}
+  m_LocalPosition: {x: 34.78, y: -35.91, z: -0.018470604}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2918,7 +2918,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 3.549202, y: 1.0408714}
+  m_Offset: {x: 3.549202, y: 0.5956955}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -2928,7 +2928,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.098404, y: 7.8253865}
+  m_Size: {x: 8.098404, y: 10.69429}
   m_EdgeRadius: 0
 --- !u!212 &1071806695
 SpriteRenderer:
@@ -5912,7 +5912,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.032354355, y: -0.27440464}
+  m_Offset: {x: -0.032354355, y: -0.3809189}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -5922,7 +5922,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.9000931, y: 0.9698347}
+  m_Size: {x: 0.9000931, y: 0.7568062}
   m_EdgeRadius: 0
 --- !u!212 &1898289207
 SpriteRenderer:
@@ -5969,8 +5969,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -44025399
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1580492942, guid: c1a6877c45fec7a41b4640314a55853a, type: 3}
@@ -6045,6 +6045,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   collisionSize: {x: 0.4, y: 0.4}
+  Inventory: []
 --- !u!1001 &1929866778
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6420,6 +6421,10 @@ PrefabInstance:
     - target: {fileID: 2710689626759698249, guid: 1712de838a0ee244783329290f65de0f, type: 3}
       propertyPath: m_Name
       value: OliveTree
+      objectReference: {fileID: 0}
+    - target: {fileID: 3481813391165378248, guid: 1712de838a0ee244783329290f65de0f, type: 3}
+      propertyPath: maxLootAmount
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
