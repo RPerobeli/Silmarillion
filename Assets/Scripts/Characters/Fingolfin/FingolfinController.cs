@@ -9,7 +9,7 @@ using UnityEngine;
 public class FingolfinController : Assets.Scripts.Interfaces.CharacterController, IInteractable
 {
     
-    private string _charName = "Fingolfin";
+    [SerializeField] private string _charName = "Fingolfin";
 
     private void Start()
     {
@@ -21,7 +21,9 @@ public class FingolfinController : Assets.Scripts.Interfaces.CharacterController
         StartCoroutine(DialogManager.Instance.ShowDialog(_charName));
     }
 
-
-
     
+
+
+
+
 }

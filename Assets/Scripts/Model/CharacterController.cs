@@ -12,23 +12,21 @@ namespace Assets.Scripts.Interfaces
 {
     public class CharacterController : MonoBehaviour
     {
-        public float MoveSpeed;
+        [SerializeField] private float MoveSpeed = 4;
         protected Vector3 Position;
         protected bool IsMoving;
         protected Animator Animator;
         public SpriteRenderer SpriteRenderer;
-        public float ConstCollision = 0.5f;
+        [SerializeField] private float ConstCollision = 0.01f;
 
         public LayerMask SolidObjectsLayer;
         public LayerMask InteractableLayer;
         protected Transform PlayerTransform;
 
-        //protected bool IsWalkable(Vector3 targetPos)
-        //{
-        //    if (Physics2D.OverlapCircle(targetPos, ConstCollision, SolidObjectsLayer | InteractableLayer) is not null)
-        //        return false;
-        //    return true;
-        //}
+        private void Update()
+        {
+            UpdateSortingLayer();
+        }
 
 
         private void DrawBox(Vector2 center, Vector2 size, Color color, float duration = 1f)
@@ -45,7 +43,7 @@ namespace Assets.Scripts.Interfaces
             Debug.DrawLine(bottomLeft, topLeft, color, duration);
         }
 
-        [SerializeField] private Vector2 collisionSize = new Vector2(1f, 1f); 
+        [SerializeField] private Vector2 collisionSize = new Vector2(0.4f, 0.4f); 
         protected bool IsWalkable(Vector3 targetPos)
         {
             Vector2 currentPos = transform.position;
@@ -121,12 +119,17 @@ namespace Assets.Scripts.Interfaces
             IsMoving = true;
             while ((targetPos - Position).sqrMagnitude > Mathf.Epsilon)
             {
-                SpriteRenderer.sortingOrder = Mathf.RoundToInt(-transform.position.y * 1);
+                UpdateSortingLayer();
                 transform.position = Vector3.MoveTowards(Position, targetPos, MoveSpeed * Time.deltaTime);
                 yield return null;
             }
             Position = targetPos;
             IsMoving = false;
+        }
+
+        protected void UpdateSortingLayer()
+        {
+            SpriteRenderer.sortingOrder = Mathf.RoundToInt(-transform.position.y * 1);
         }
     }
 }

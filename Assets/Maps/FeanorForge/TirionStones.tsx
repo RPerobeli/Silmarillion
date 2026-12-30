@@ -177,7 +177,7 @@
  </tile>
  <tile id="82">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="36" y="0" width="12" height="48"/>
+   <object id="1" x="37.901" y="0" width="10.099" height="48"/>
   </objectgroup>
  </tile>
  <tile id="86">
@@ -866,6 +866,31 @@
  <tile id="765">
   <objectgroup draworder="index" id="2">
    <object id="1" x="0" y="0" width="35" height="48"/>
+  </objectgroup>
+ </tile>
+ <tile id="916">
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="19" y="0" width="12.9937" height="31"/>
+  </objectgroup>
+ </tile>
+ <tile id="918">
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="41" y="0" width="7" height="31"/>
+  </objectgroup>
+ </tile>
+ <tile id="919">
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="0" y="0" width="7" height="31"/>
+  </objectgroup>
+ </tile>
+ <tile id="920">
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="42" y="0" width="6" height="29"/>
+  </objectgroup>
+ </tile>
+ <tile id="921">
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="0" y="0" width="8" height="29"/>
   </objectgroup>
  </tile>
 </tileset>
