@@ -9121,14 +9121,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 398407718}
     m_Modifications:
-    - target: {fileID: 4276081448183724660, guid: a704e672458af964ca27b90fe2f4096d, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4276081448183724660, guid: a704e672458af964ca27b90fe2f4096d, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 5452211317930229228, guid: a704e672458af964ca27b90fe2f4096d, type: 3}
       propertyPath: m_Name
       value: InventoryItem

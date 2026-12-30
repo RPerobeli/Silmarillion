@@ -247,6 +247,7 @@ GameObject:
   - component: {fileID: 2238337959564843091}
   - component: {fileID: 6029078969613449323}
   - component: {fileID: 8432915991714461189}
+  - component: {fileID: 4616751392926137994}
   m_Layer: 5
   m_Name: InventoryItem
   m_TagString: Untagged
@@ -370,6 +371,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 251113aec8af33b46bc86f8c846169ef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &4616751392926137994
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5452211317930229228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5666c4e8823fa5343a616766dc9757c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryDraggingItem
 --- !u!1 &8132221963302248941
 GameObject:
   m_ObjectHideFlags: 0
