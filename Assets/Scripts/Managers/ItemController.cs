@@ -50,37 +50,39 @@ public class ItemController : MonoBehaviour
 
     public void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player"))
-        {
-            var player = collision.gameObject.GetComponent<FeanorController>();
-            InventoryItem itemToAdd = player.Inventory.FirstOrDefault(i => i.Item.Id == Item.Id);
-            if (itemToAdd is not null)
-            {
-                itemToAdd.Quantity++;
-                Debug.Log("Pegou Item");
-                Destroy(this.gameObject);
-            }
-            else
-            {
-                if (player.Inventory.Count < 12)
-                {
-                    itemToAdd = new InventoryItem()
-                    {
-                        Item = Item,
-                        Quantity = 1
-                    };
+        if (!_canBeCollected || !collision.CompareTag("Player"))
+            return;
 
-                    player.AddToInventory(itemToAdd);
-                    Debug.Log("Pegou Item");
-                    Destroy(this.gameObject);
-                }
-                else
-                {
-                    //Som de não pick up
-                }
-            }
-            
+        var player = collision.gameObject.GetComponent<FeanorController>();
+        if (player == null || Item == null)
+            return;
+
+        InventoryItem existingSlot = player.Inventory.FirstOrDefault(i => i != null && i.Item != null && i.Item.Id == Item.Id);
+        //InventoryItem itemToAdd = player.Inventory.FirstOrDefault(i => i.Item.Id == Item.Id);
+
+        if (existingSlot != null)
+        {
+            existingSlot.Quantity++;
+            Debug.Log("Pegou Item");
+            Destroy(gameObject);
+            return;
         }
+        var newItem = new InventoryItem
+        {
+            Item = Item,
+            Quantity = 1
+        };
+        if (player.AddToInventory(newItem))
+        {
+            Debug.Log("Pegou Item");
+            Destroy(gameObject);
+        }
+        else
+        {
+            Debug.Log("Inventario cheio, não é possível pegar o item: " + Item.Name);
+            // Som de inventário cheio / não pick up
+        }
+    
     }
 
     private void OnDisable()

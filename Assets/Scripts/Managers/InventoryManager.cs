@@ -15,6 +15,7 @@ public class InventoryManager : MonoBehaviour
 
     public Transform ItemContent;
     public GameObject InventoryItem;
+    [SerializeField] private GameObject InventorySlot;
 
     private void Awake()
     {
@@ -52,14 +53,36 @@ public class InventoryManager : MonoBehaviour
 
     public void ListItems()
     {
-        //Clear Inventory
-        foreach(Transform item in ItemContent)
+        if (ItemContent == null || InventoryItem == null)
         {
-            Destroy(item.gameObject);
+            Debug.LogWarning($"[{nameof(InventoryManager)}] ItemContent ou InventoryItem não atribuído.", this);
+            return;
         }
-        foreach(InventoryItem item in FeanorController.Instance.Inventory)
+        //Clear Inventory
+        foreach (Transform slot in ItemContent)
         {
-            GameObject obj = Instantiate(InventoryItem, ItemContent);
+            for (int i = slot.childCount - 1; i >= 0; i--)
+            {
+                GameObject childObj = slot.GetChild(i).gameObject;
+                childObj.SetActive(false);
+                Destroy(childObj);
+            }
+        }
+
+        if (FeanorController.Instance == null || FeanorController.Instance.Inventory == null)
+            return;
+        foreach (InventoryItem item in FeanorController.Instance.Inventory)
+        {
+            
+            if (item == null || item.Item == null)
+                continue;
+            Transform emptySlot = FindFirstEmptySlot();
+            if (emptySlot == null)
+            {
+                Debug.LogWarning($"[{nameof(InventoryManager)}] Inventário cheio: não há mais slots vazios para '{item.Item.Name}'.", this);
+                break;
+            }
+            GameObject obj = Instantiate(InventoryItem, emptySlot);
             var controller = obj.GetComponent<InventoryItemController>();
             controller.SetItem(item.Item);
 
@@ -71,6 +94,28 @@ public class InventoryManager : MonoBehaviour
             itemIcon.sprite = item.Item.Icon;
             itemQuantity.text = item.Quantity.ToString();
         }
+    }
+    private Transform FindFirstEmptySlot()
+    {
+        foreach (Transform slot in ItemContent)
+        {
+            bool hasActiveChild = false;
+
+            foreach (Transform child in slot)
+            {
+                // Como Destroy() só roda no fim do frame, ignoramos objetos já desativados
+                if (child.gameObject.activeSelf)
+                {
+                    hasActiveChild = true;
+                    break;
+                }
+            }
+
+            if (!hasActiveChild)
+                return slot;
+        }
+
+        return null;
     }
 
 

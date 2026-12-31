@@ -11,7 +11,11 @@ public class FeanorController : Assets.Scripts.Interfaces.CharacterController, I
 {
     public static FeanorController Instance { get; private set; }
     public static event Action<FeanorController> OnInstanceChanged;
-    public List<InventoryItem> Inventory;
+    public const int InventoryCapacity = 16;
+    [SerializeField]
+    private InventoryItem[] _inventory = new InventoryItem[InventoryCapacity];
+
+    public IReadOnlyList<InventoryItem> Inventory => _inventory;
 
     //carrega o Feanor na cena de destino, se houver uma instancia lá, insere na mesma posição
     private static Vector3 _pendingSpawnPosition;
@@ -31,7 +35,17 @@ public class FeanorController : Assets.Scripts.Interfaces.CharacterController, I
         DontDestroyOnLoad(gameObject);
 
         Animator = GetComponent<Animator>();
-        Inventory ??= new List<InventoryItem>();
+        #region Inventory
+        if (_inventory == null || _inventory.Length != InventoryCapacity)
+        {
+            var resized = new InventoryItem[InventoryCapacity];
+            if (_inventory != null)
+            {
+                Array.Copy(_inventory, resized, Math.Min(_inventory.Length, InventoryCapacity));
+            }
+            _inventory = resized;
+        }
+        #endregion
 
         OnInstanceChanged?.Invoke(this);
     }
@@ -125,9 +139,21 @@ public class FeanorController : Assets.Scripts.Interfaces.CharacterController, I
         }
     }
 
-    public void AddToInventory(InventoryItem item)
+    public bool AddToInventory(InventoryItem item)
     {
-        this. Inventory.Add(item);
+        if (item == null)
+            return false;
+
+        for (int i = 0; i < _inventory.Length; i++)
+        {
+            if (_inventory[i].Item == null)
+            {
+                _inventory[i] = item;
+                return true;
+            }
+        }
+
+        return false; // Inventário cheio
     }
 
 

@@ -383,6 +383,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5666c4e8823fa5343a616766dc9757c1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InventoryDraggingItem
+  parentAfterDrag: {fileID: 0}
+  image: {fileID: 2238337959564843091}
 --- !u!1 &8132221963302248941
 GameObject:
   m_ObjectHideFlags: 0
