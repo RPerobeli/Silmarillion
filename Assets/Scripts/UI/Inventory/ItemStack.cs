@@ -3,7 +3,7 @@ using UnityEngine.UI;
 
 public class ItemStack : MonoBehaviour
 {
-    private Item _item;
+    [SerializeField] private Item _item;
     [SerializeField] private int quantity = 1;
     [SerializeField] private Text quantityText;
 
@@ -22,6 +22,11 @@ public class ItemStack : MonoBehaviour
         RefreshUI();
     }
 
+    public void SetQuantity(int newQuantity)
+    {
+        quantity = newQuantity;
+        RefreshUI();
+    }
     public void Add(int amount)
     {
         quantity += amount;
@@ -33,6 +38,10 @@ public class ItemStack : MonoBehaviour
         _item = newItem;
     }
 
+    public Item GetItem()
+    {
+        return _item;
+    }
     public void RefreshUI()
     {
         if (quantityText != null)

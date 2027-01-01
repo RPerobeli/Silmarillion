@@ -13,6 +13,10 @@ public class InventoryItemController : MonoBehaviour, IPointerEnterHandler, IPoi
     {
         _item = item;
     }
+    public Item GetItem()
+    {
+        return _item;
+    }
 
     public void OnPointerEnter(PointerEventData eventData)
     {

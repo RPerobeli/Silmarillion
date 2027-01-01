@@ -66,11 +66,8 @@ public class ItemController : MonoBehaviour
             Destroy(gameObject);
             return;
         }
-        var newItem = new InventoryItem
-        {
-            Item = Item,
-            Quantity = 1
-        };
+        var newItem = new InventoryItem(Item, 1);
+
         if (player.AddToInventory(newItem))
         {
             Debug.Log("Pegou Item");

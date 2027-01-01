@@ -81,8 +81,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -44025399
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1091005186120922949, guid: c42e2a44a1e4eee4c9cf7d7ef9e47680, type: 3}
@@ -181,6 +181,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6826cf11d69cc21468aa9e583a28a506, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ToolController
+  activeDuration: 4
+  _uiManager: {fileID: 0}
+  toolItemData: {fileID: 11400000, guid: b63504b30ae925b479fc53a076c1948d, type: 2}
+  inventoryItemPrefab: {fileID: 5452211317930229228, guid: a704e672458af964ca27b90fe2f4096d, type: 3}
 --- !u!95 &6091434357855178263
 Animator:
   serializedVersion: 7

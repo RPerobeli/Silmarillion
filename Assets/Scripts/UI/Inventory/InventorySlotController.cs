@@ -16,13 +16,27 @@ public class InventorySlotController : MonoBehaviour, IDropHandler
         // Procura se já existe um item neste slot (ignorando o próprio item arrastado, se houver)
         InventoryDraggingItem existingItem = FindExistingItem(draggingItem);
 
-        if (existingItem != null && originSlot != null)
+        if (existingItem != null)
         {
-            // Troca: item que estava aqui vai para o slot de origem
-            existingItem.transform.SetParent(originSlot);
-            existingItem.transform.localPosition = Vector3.zero;
-            existingItem.transform.localScale = Vector3.one;
-            existingItem.parentAfterDrag = originSlot;
+            ItemStack existingStack = existingItem.GetComponent<ItemStack>();
+            ItemStack draggedStack = draggingItem.GetComponent<ItemStack>();
+
+            // Mesmo item: agrupa somando as quantidades e remove o arrastado
+            if (existingStack != null && draggedStack != null && existingStack.ItemId == draggedStack.ItemId)
+            {
+                existingStack.Add(draggedStack.Quantity);
+                Destroy(draggingItem.gameObject);
+                return;
+            }
+
+            // Itens diferentes: faz a troca se houver slot de origem
+            if (originSlot != null)
+            {
+                existingItem.transform.SetParent(originSlot, false);
+                existingItem.transform.localPosition = Vector3.zero;
+                existingItem.transform.localScale = Vector3.one;
+                existingItem.parentAfterDrag = originSlot;
+            }
         }
 
         // define este slot como destino para o item arrastado

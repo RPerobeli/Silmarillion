@@ -15,7 +15,7 @@ public class InventoryManager : MonoBehaviour
     public event Action OnHideInventory;
 
     public Transform ItemContent;
-    public GameObject InventoryItem;
+    public GameObject InventoryItemPrefab;
     [SerializeField] private GameObject InventorySlot;
 
     private void Awake()
@@ -56,7 +56,7 @@ public class InventoryManager : MonoBehaviour
 
     public void ListItems()
     {
-        if (ItemContent == null || InventoryItem == null)
+        if (ItemContent == null || InventoryItemPrefab == null)
         {
             Debug.LogWarning($"[{nameof(InventoryManager)}] ItemContent ou InventoryItem não atribuído.", this);
             return;
@@ -85,11 +85,14 @@ public class InventoryManager : MonoBehaviour
                 Debug.LogWarning($"[{nameof(InventoryManager)}] Inventário cheio: não há mais slots vazios para '{item.Item.Name}'.", this);
                 break;
             }
-            GameObject obj = Instantiate(InventoryItem, emptySlot);
+            GameObject obj = Instantiate(InventoryItemPrefab, emptySlot);
             var controller = obj.GetComponent<InventoryItemController>();
             controller.SetItem(item.Item);
-            //var stack = obj.GetComponent<ItemStack>();
-            
+
+            ItemStack stack = obj.GetComponent<ItemStack>();
+            stack.SetItem(item.Item);
+            stack.SetQuantity(item.Quantity);
+
 
             var itemName = obj.transform.Find("ItemName").GetComponent<Text>();
             var itemIcon = obj.transform.Find("ItemIcon").GetComponent<Image>();
