@@ -9,6 +9,7 @@ using UnityEngine.SceneManagement;
 
 public class FeanorController : Assets.Scripts.Interfaces.CharacterController, IInteractable
 {
+    [SerializeField] private GameObject _uiManager;
     public static FeanorController Instance { get; private set; }
     public static event Action<FeanorController> OnInstanceChanged;
     public const int InventoryCapacity = 16;
@@ -119,6 +120,18 @@ public class FeanorController : Assets.Scripts.Interfaces.CharacterController, I
         }
         #endregion
 
+        #region Crafting Menu
+        if (Input.GetKeyDown(KeyCode.C))
+        {
+            var craftingMenu = _uiManager.GetComponent<CraftingMenuManager>();
+            StartCoroutine(InventoryManager.Instance.ShowInventory(() =>
+            {
+                if (craftingMenu != null)
+                    craftingMenu.ShowCraftingMenu();
+            }));
+        }
+        #endregion
+
         #region Interact
         if (Input.GetKeyDown(KeyCode.Z))
         {
@@ -146,7 +159,7 @@ public class FeanorController : Assets.Scripts.Interfaces.CharacterController, I
 
         for (int i = 0; i < _inventory.Length; i++)
         {
-            if (_inventory[i].Item == null)
+            if (_inventory[i]?.Item == null)
             {
                 _inventory[i] = item;
                 return true;

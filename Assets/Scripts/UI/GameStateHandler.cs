@@ -71,6 +71,13 @@ public class GameStateHandler : MonoBehaviour
             
         };
 
+        CraftingMenuManager.Instance.OnHideCraftingMenu += () =>
+        {
+            if (CurrentGameState == EGameState.Inventory)
+                CurrentGameState = EGameState.FreeRoam;
+
+        };
+
 
 
     }
@@ -96,6 +103,7 @@ public class GameStateHandler : MonoBehaviour
             case (EGameState.Inventory):
                 {
                     InventoryManager.Instance.HandleUpdate();
+                    CraftingMenuManager.Instance.HandleUpdate();    
                     break;
                 }
 

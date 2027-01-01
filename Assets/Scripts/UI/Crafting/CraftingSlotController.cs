@@ -1,7 +1,8 @@
+using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public class InventorySlotController : MonoBehaviour, IDropHandler
+public class CraftingSlotController : MonoBehaviour, IDropHandler
 {
     public void OnDrop(PointerEventData eventData)
     {

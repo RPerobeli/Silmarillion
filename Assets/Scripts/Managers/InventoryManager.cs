@@ -8,6 +8,7 @@ public class InventoryManager : MonoBehaviour
 {
     public static InventoryManager Instance { get; private set; }
     public GameObject InventoryBox;
+    public GameObject CraftingMenu;
     private Animator Animator;
 
     public event Action OnShowInventory;
@@ -41,14 +42,16 @@ public class InventoryManager : MonoBehaviour
         yield return new WaitForEndOfFrame();
         OnHideInventory?.Invoke();
         Animator.SetBool("InventoryState", false);
+        if(CraftingMenu.activeSelf) CraftingMenu.SetActive(false);
     }
 
-    public IEnumerator<WaitForEndOfFrame> ShowInventory()
+    public IEnumerator<WaitForEndOfFrame> ShowInventory(Action onComplete = null)
     {
         yield return new WaitForEndOfFrame();
         ListItems();
         OnShowInventory?.Invoke();
         Animator.SetBool("InventoryState", true);
+        onComplete?.Invoke();
     }
 
     public void ListItems()
@@ -85,12 +88,15 @@ public class InventoryManager : MonoBehaviour
             GameObject obj = Instantiate(InventoryItem, emptySlot);
             var controller = obj.GetComponent<InventoryItemController>();
             controller.SetItem(item.Item);
+            //var stack = obj.GetComponent<ItemStack>();
+            
 
             var itemName = obj.transform.Find("ItemName").GetComponent<Text>();
             var itemIcon = obj.transform.Find("ItemIcon").GetComponent<Image>();
             var itemQuantity = obj.transform.Find("QuantityPanel").Find("ItemQuantity").GetComponent<Text>();
 
             itemName.text = item.Item.Name;
+            itemIcon.sprite = item.Item.Icon;
             itemIcon.sprite = item.Item.Icon;
             itemQuantity.text = item.Quantity.ToString();
         }

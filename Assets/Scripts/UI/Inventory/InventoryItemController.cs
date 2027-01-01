@@ -17,7 +17,7 @@ public class InventoryItemController : MonoBehaviour, IPointerEnterHandler, IPoi
     public void OnPointerEnter(PointerEventData eventData)
     {
         Debug.Log("OnPointerEnter: " + _item.Name);
-        TooltipManager.OnShowTooltip(_item.Name);
+        TooltipManager.OnShowTooltip?.Invoke(_item.Name);
 
     }
     public void OnPointerExit(PointerEventData eventData)
@@ -25,7 +25,7 @@ public class InventoryItemController : MonoBehaviour, IPointerEnterHandler, IPoi
         if (eventData.fullyExited)
         {
             Debug.Log("OnPointerExit: " + _item.Name);
-            TooltipManager.OnHideTooltip();
+            TooltipManager.OnHideTooltip?.Invoke();
         }
     }
 }

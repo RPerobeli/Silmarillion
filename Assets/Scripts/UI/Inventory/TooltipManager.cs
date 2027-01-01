@@ -10,14 +10,12 @@ public class TooltipManager : MonoBehaviour
     public static Action<string> OnShowTooltip;
     public static Action OnHideTooltip;
 
-    private Text tooltipText;
-    private RectTransform backgroundRectTransform;
+    [SerializeField] private Text tooltipText;
+    [SerializeField] private RectTransform backgroundRectTransform;
 
 
     private void Awake()
     {
-
-        backgroundRectTransform = transform.Find("Background").GetComponent<RectTransform>();
         tooltipText = transform.Find("TooltipText").GetComponent<Text>();
         OnShowTooltip += ShowTooltip;
         OnHideTooltip += HideTooltip;

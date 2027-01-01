@@ -58,7 +58,6 @@ public class ItemController : MonoBehaviour
             return;
 
         InventoryItem existingSlot = player.Inventory.FirstOrDefault(i => i != null && i.Item != null && i.Item.Id == Item.Id);
-        //InventoryItem itemToAdd = player.Inventory.FirstOrDefault(i => i.Item.Id == Item.Id);
 
         if (existingSlot != null)
         {
