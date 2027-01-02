@@ -88,7 +88,7 @@ public class ToolController : MonoBehaviour, IInteractable
     // Update is called once per frame
     void Update()
     {
-        _spriteRenderer.sortingOrder = Mathf.RoundToInt(-transform.position.y * 1);
+        _spriteRenderer.sortingOrder = Mathf.RoundToInt(-transform.position.y - 1);
     }
 
     private IEnumerator AnimateCoroutine()

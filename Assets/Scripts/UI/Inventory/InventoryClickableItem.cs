@@ -43,6 +43,7 @@ public class InventoryClickableItem : MonoBehaviour
         if (slotExistente != null)
         {
             slotExistente.Add(1);
+            CraftingSlotController.NotifySlotChanged(slotExistente.transform.parent);
         }
         else
         {
@@ -61,6 +62,7 @@ public class InventoryClickableItem : MonoBehaviour
                 novoStack.SetQuantity(1); // adicione este método no ItemStack
             var itemController = gameObject.GetComponent<InventoryItemController>();
             novoStack.SetItem(itemController.GetItem());
+            CraftingSlotController.NotifySlotChanged(slotVazio);
         }
         // 2. Retira 1 do stack do inventário
         if (_stack.Quantity > 1)

@@ -16,4 +16,6 @@ MonoBehaviour:
   Name: Olive Mill
   Icon: {fileID: 373342533130402748, guid: c06a6a83644022c49a435fdf5bffb4c1, type: 3}
   Craftable: 0
-  Ingredients: 
+  Ingredients: []
+  IsIngredientOf:
+  - {fileID: 11400000, guid: 666d809dc0b0f954ca3284b29c522a59, type: 2}

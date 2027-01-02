@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebb8c242b74a3b44aa4fbcf0ddb89ded, type: 3}
+  m_Name: OliveOil
+  m_EditorClassIdentifier: Assembly-CSharp::Recipe
+  Id: 1
+  Ingredients:
+  - Item: {fileID: 11400000, guid: 68e0d297cd9e3ec41b62f77c71235e58, type: 2}
+    Quantity: 2
+  - Item: {fileID: 11400000, guid: b63504b30ae925b479fc53a076c1948d, type: 2}
+    Quantity: 1
+  Active: 1
+  CraftedProduct: {fileID: 11400000, guid: 666d809dc0b0f954ca3284b29c522a59, type: 2}

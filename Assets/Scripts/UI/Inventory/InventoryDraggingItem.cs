@@ -45,10 +45,18 @@ public class InventoryDraggingItem : MonoBehaviour, IDragHandler, IBeginDragHand
 
     public void OnEndDrag(PointerEventData eventData)
     {
+        Transform previousParent = transform.parent;
+
         Debug.Log("End dragging item: " + gameObject.name);
         transform.SetParent(parentAfterDrag);
         transform.localPosition = Vector3.zero;
         image.raycastTarget = true;
+
+        if (previousParent != parentAfterDrag)
+        {
+            CraftingSlotController.NotifySlotChanged(previousParent);
+            CraftingSlotController.NotifySlotChanged(parentAfterDrag);
+        }
 
         //// Visualizar onde soltou o item
         //var ped = new PointerEventData(EventSystem.current) { position = eventData.position };

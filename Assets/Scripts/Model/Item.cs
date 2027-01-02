@@ -10,6 +10,8 @@ public class Item : ScriptableObject
     public string Name;
     public Sprite Icon;
     public bool Craftable;
-    public List<int> Ingredients;
+    public List<Ingredient> Ingredients;
+
+    public List<Item> IsIngredientOf;
 
 }

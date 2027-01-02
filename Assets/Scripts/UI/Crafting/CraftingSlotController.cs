@@ -1,9 +1,24 @@
+using System;
 using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
 public class CraftingSlotController : MonoBehaviour, IDropHandler
 {
+    public static event Action<CraftingSlotController> OnAnySlotChanged;
+
+    public void NotifySlotChanged()
+    {
+        OnAnySlotChanged?.Invoke(this);
+    }
+
+    public static void NotifySlotChanged(Transform slotTransform)
+    {
+        if (slotTransform != null && slotTransform.TryGetComponent(out CraftingSlotController slot))
+        {
+            slot.NotifySlotChanged();
+        }
+    }
     public void OnDrop(PointerEventData eventData)
     {
         GameObject dropped = eventData.pointerDrag;
@@ -31,6 +46,10 @@ public class CraftingSlotController : MonoBehaviour, IDropHandler
         draggingItem.transform.SetParent(transform, false);
         draggingItem.transform.localPosition = Vector3.zero;
         draggingItem.transform.localScale = Vector3.one;
+
+        NotifySlotChanged();
+        if (originSlot != null && originSlot != transform)
+            NotifySlotChanged(originSlot);
     }
     private InventoryDraggingItem FindExistingItem(InventoryDraggingItem draggingItem)
     {

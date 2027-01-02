@@ -16,4 +16,6 @@ MonoBehaviour:
   Name: Olive Herb
   Icon: {fileID: 21300000, guid: 926e7c6ec32bf76418f526b27adf5e11, type: 3}
   Craftable: 0
-  Ingredients: 
+  Ingredients: []
+  IsIngredientOf:
+  - {fileID: 11400000, guid: 666d809dc0b0f954ca3284b29c522a59, type: 2}

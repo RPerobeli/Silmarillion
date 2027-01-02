@@ -7,6 +7,8 @@ public class CraftingMenuManager : MonoBehaviour
     public GameObject CraftingMenu;
     public Action OnHideCraftingMenu;
 
+    public Action OnShowCraftingMenu;
+
     private void Awake()
     {
         if (Instance == null)
@@ -26,6 +28,7 @@ public class CraftingMenuManager : MonoBehaviour
     public void ShowCraftingMenu()
     {
         CraftingMenu.SetActive(true);
+        OnShowCraftingMenu?.Invoke();
     }
     private void HideCraftingMenu()
     {
